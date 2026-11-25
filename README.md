@@ -12,7 +12,7 @@ Official community portal (published at **https://open.krewire.com/**) — the c
 | :--- | :--- |
 | **This portal** (`krewire.github.io`) | Discovery and community: where to start, how to contribute, community channels, and sponsorship tiers. |
 | **[krewire.com](https://krewire.com/docs)** (`krewire/krewire.com`) | Canonical documentation: installation, quickstart, guides, CLI reference (EN/ID). |
-| **[krewire/krewire](https://github.com/krewire/krewire)** | Foundational pure-Go core monorepo (37 domain modules without root `go.mod`). |
+| **[krewire/krewire](https://github.com/krewire/krewire)** | Foundational pure-Go core monorepo (35 domain modules without root `go.mod`). |
 | **[krewire/hub](https://github.com/krewire/hub)** | Official Port & Adapter repository for third-party software and external database drivers. |
 
 ## License

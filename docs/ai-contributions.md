@@ -35,7 +35,7 @@ To facilitate effective peer review without imposing unnecessary bureaucratic fr
 
 - **Material AI Assistance (Disclosure Recommended)**:
   - If a pull request, substantial architecture change, new feature, complex algorithm, or major documentation section was materially drafted or heavily assisted by an AI model (e.g., Claude, Gemini, GPT-4o, Krew, or DeepSeek), contributors should include a brief disclosure in the pull request description.
-  - *Example*: `Assisted by: Krewire Krew agent (Claude 3.7 Sonnet) for initial test case generation and refactoring.`
+  - *Example*: `Assisted by: Krewire Agent (Claude 3.7 Sonnet) for initial test case generation and refactoring.`
 - **Routine / Assistive Use (No Disclosure Required)**:
   - Standard editor autocompletions (e.g. GitHub Copilot line completions), spelling/grammar correction tools, docstring formatting, or trivial code formatting do **not** require disclosure.
 - **Fair Review**:
