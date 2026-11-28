@@ -20,6 +20,10 @@ for wf in "${REPO_ROOT}/.github/workflows/"*.yaml; do
     echo "FAIL: Workflow $(basename "$wf") does not clone krew.git!" >&2
     exit 1
   fi
+  if ! grep -q "agent.git" "$wf"; then
+    echo "FAIL: Workflow $(basename "$wf") does not clone agent.git!" >&2
+    exit 1
+  fi
   if ! grep -q "hub.git" "$wf"; then
     echo "FAIL: Workflow $(basename "$wf") does not clone hub.git!" >&2
     exit 1
