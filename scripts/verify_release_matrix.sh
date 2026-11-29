@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # ─────────────────────────────────────────────────────────────────────────────
 # Test Suite: Release Pipeline & Contributor Portal Deploy Gate Matrix (Issue #15)
-# Validates gate policies for stable, LTS, pre-releases, experimental, and dev tracks.
+# Validates gate policies for stable, LTS, pre-releases, experimental, canary, and dev tracks.
 # ─────────────────────────────────────────────────────────────────────────────
 set -euo pipefail
 
@@ -33,7 +33,7 @@ evaluate_gate() {
       return 1
     fi
     if [[ "${HEAD_BRANCH}" =~ ^v[0-9]+\.[0-9]+\.[0-9]+(-lts.*)?$ ]]; then
-      if [[ "${HEAD_BRANCH}" =~ -(rc|beta|alpha|exp|dev|nightly) ]]; then
+      if [[ "${HEAD_BRANCH}" =~ -(rc|beta|alpha|canary|exp|dev|nightly) ]]; then
         return 1
       fi
       return 0
@@ -46,7 +46,7 @@ evaluate_gate() {
       return 1
     fi
     local TAG="${PUSH_REF#refs/tags/}"
-    if [[ "${TAG}" =~ -(rc|beta|alpha|exp|dev|nightly) ]]; then
+    if [[ "${TAG}" =~ -(rc|beta|alpha|canary|exp|dev|nightly) ]]; then
       return 1
     fi
     return 0
@@ -100,7 +100,7 @@ assert_gate "RC pre-release success (v1.0.0-rc.1)" "BLOCK" "workflow_run" "succe
 assert_gate "Beta pre-release success (v1.0.0-beta.1)" "BLOCK" "workflow_run" "success" "v1.0.0-beta.1" "0123456789abcdef0123456789abcdef01234567" "" ""
 assert_gate "Alpha pre-release success (v1.0.0-alpha.1)" "BLOCK" "workflow_run" "success" "v1.0.0-alpha.1" "0123456789abcdef0123456789abcdef01234567" "" ""
 assert_gate "Experimental release success (v1.0.0-exp.1)" "BLOCK" "workflow_run" "success" "v1.0.0-exp.1" "0123456789abcdef0123456789abcdef01234567" "" ""
-assert_gate "Dev track release success (v1.0.0-dev.1)" "BLOCK" "workflow_run" "success" "v1.0.0-dev.1" "0123456789abcdef0123456789abcdef01234567" "" ""
+assert_gate "Canary track release success (v1.0.0-canary.1)" "BLOCK" "workflow_run" "success" "v1.0.0-canary.1" "0123456789abcdef0123456789abcdef01234567" "" ""
 assert_gate "Nightly release success (v0.2.0-nightly.20261124)" "BLOCK" "workflow_run" "success" "v0.2.0-nightly.20261124" "0123456789abcdef0123456789abcdef01234567" "" ""
 assert_gate "Untagged default branch success (main)" "BLOCK" "workflow_run" "success" "main" "0123456789abcdef0123456789abcdef01234567" "" ""
 assert_gate "Missing head_sha" "BLOCK" "workflow_run" "success" "v1.0.0" "" "" ""
