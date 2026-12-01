@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-02",
+  "registry_url": "https://krewire.github.io/registry/ecosystem.json",
+  "packages": [
+    {
+      "name": "sqlite",
+      "kind": "adapter",
+      "module": "github.com/krewire/hub/sqlite",
+      "repo": "https://github.com/krewire/hub",
+      "description": "Pure-Go SQLite database adapter for Krewire ORM and migrations.",
+      "tier": "official",
+      "conformance": true,
+      "license": "MIT"
+    },
+    {
+      "name": "postgres",
+      "kind": "adapter",
+      "module": "github.com/krewire/hub/postgres",
+      "repo": "https://github.com/krewire/hub",
+      "description": "PostgreSQL database adapter backed by pgx/v5 for Krewire ORM.",
+      "tier": "official",
+      "conformance": true,
+      "license": "MIT"
+    },
+    {
+      "name": "mysql",
+      "kind": "adapter",
+      "module": "github.com/krewire/hub/mysql",
+      "repo": "https://github.com/krewire/hub",
+      "description": "MySQL / MariaDB database adapter for Krewire ORM.",
+      "tier": "official",
+      "conformance": true,
+      "license": "MIT"
+    },
+    {
+      "name": "redis",
+      "kind": "adapter",
+      "module": "github.com/krewire/hub/redis",
+      "repo": "https://github.com/krewire/hub",
+      "description": "Redis cache, session, and queue driver adapter.",
+      "tier": "official",
+      "conformance": true,
+      "license": "MIT"
+    },
+    {
+      "name": "tailwind",
+      "kind": "adapter",
+      "module": "github.com/krewire/hub/tailwind",
+      "repo": "https://github.com/krewire/hub",
+      "description": "Tailwind CSS bridge adapter for Krewire web builds.",
+      "tier": "official",
+      "conformance": true,
+      "license": "MIT"
+    },
+    {
+      "name": "svelte",
+      "kind": "adapter",
+      "module": "github.com/krewire/hub/svelte",
+      "repo": "https://github.com/krewire/hub",
+      "description": "Svelte island compiler adapter for progressive Krewire web apps.",
+      "tier": "official",
+      "conformance": true,
+      "license": "MIT"
+    },
+    {
+      "name": "vue",
+      "kind": "adapter",
+      "module": "github.com/krewire/hub/vue",
+      "repo": "https://github.com/krewire/hub",
+      "description": "Vue island compiler adapter for progressive Krewire web apps.",
+      "tier": "official",
+      "conformance": true,
+      "license": "MIT"
+    },
+    {
+      "name": "plugin",
+      "kind": "plugin",
+      "module": "github.com/krewire/hub/plugin",
+      "repo": "https://github.com/krewire/hub",
+      "description": "Port & Adapter plugin contract and lifecycle SDK for building Krewire extensions.",
+      "tier": "official",
+      "conformance": true,
+      "license": "MIT"
+    },
+    {
+      "name": "ui",
+      "kind": "ui",
+      "module": "github.com/krewire/ui/components",
+      "repo": "https://github.com/krewire/ui",
+      "description": "66 accessible .kiw UI components and scoped CSS design system.",
+      "tier": "official",
+      "conformance": true,
+      "license": "MIT"
+    },
+    {
+      "name": "agent",
+      "kind": "plugin",
+      "module": "github.com/krewire/agent/core",
+      "repo": "https://github.com/krewire/agent",
+      "description": "Autonomous AI agent engine, multi-provider LLM integrations, and SDLC tools.",
+      "tier": "official",
+      "conformance": true,
+      "license": "MIT"
+    }
+  ]
+}
