@@ -27,12 +27,12 @@ layout: Landing
           <span class="kui-text-primary">Empower Open Source Engineers.</span>
         </h1>
 
-        <p class="kui-text-sm sm:kui-text-base md:kui-text-lg kui-text-muted kui-leading-relaxed kui-max-w-xl kui-mb-7"
+        <p class="kui-w-full kui-text-sm sm:kui-text-base md:kui-text-lg kui-text-muted kui-leading-relaxed kui-mb-7"
            data-i18n="hero.lead">
           Krewire is an open-source movement building modular Go libraries, a framework-agnostic UI system, an autonomous AI agent runtime, and a unified developer CLI — MIT-licensed and engineered to run on minimal hardware.
         </p>
 
-        <div class="kui-w-full kui-max-w-xl kui-flex kui-flex-col kui-gap-3 kui-mb-8">
+        <div class="kui-w-full kui-flex kui-flex-col kui-gap-3 kui-mb-8">
           <Terminal Command="curl -fsSL https://krewire.com/scripts/install.sh | sh" Class="kui-w-full" />
           <Terminal Command="krew new my-app && cd my-app && krew dev" PromptColor="muted" Class="kui-w-full" />
         </div>
