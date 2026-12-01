@@ -22,7 +22,7 @@ import sys
 import time
 from typing import Dict, List, Set, Tuple
 
-REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+REPO_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 BUILD_DIR = os.path.join(REPO_ROOT, ".krewire", "build")
 LANG_DIR = os.path.join(REPO_ROOT, "lang")
 PUBLIC_DIR = os.path.join(REPO_ROOT, "public")

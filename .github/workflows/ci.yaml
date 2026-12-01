@@ -26,13 +26,13 @@ jobs:
 
       - name: Verify Workflows
         run: |
-          chmod +x scripts/verify_workflows.sh
-          ./scripts/verify_workflows.sh
+          chmod +x scripts/sh/verify_workflows.sh
+          ./scripts/sh/verify_workflows.sh
 
       - name: Run Release Matrix & Deploy Gate Verification
         run: |
-          chmod +x scripts/verify_release_matrix.sh
-          ./scripts/verify_release_matrix.sh
+          chmod +x scripts/sh/verify_release_matrix.sh
+          ./scripts/sh/verify_release_matrix.sh
 
       - name: Install canonical Krew CLI
         run: |
@@ -54,8 +54,8 @@ jobs:
           krew version
           krew build
           test -d .krewire/build || { echo "Build output missing"; exit 1; }
-          chmod +x scripts/verify_portal.sh
-          ./scripts/verify_portal.sh
+          chmod +x scripts/sh/verify_portal.sh
+          ./scripts/sh/verify_portal.sh
           if [ -d "cmd" ]; then
             CGO_ENABLED=0 go test -v ./...
             CGO_ENABLED=0 go build ./...

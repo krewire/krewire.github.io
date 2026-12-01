@@ -57,7 +57,7 @@ jobs:
           cache: true
 
       - name: Verify obsolete CLI paths not present
-        run: ./scripts/verify_workflows.sh
+        run: ./scripts/sh/verify_workflows.sh
 
       - name: Install canonical Krew CLI
         run: |

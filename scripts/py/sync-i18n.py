@@ -54,7 +54,7 @@ def load_locale_dict(root, locale):
 
 def main():
     check_only = "--check" in sys.argv[1:]
-    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
     dicts = {}
     for loc in LOCALES:

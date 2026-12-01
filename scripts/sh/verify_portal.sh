@@ -5,7 +5,7 @@
 set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-REPO_DIR="$(cd "${SCRIPT_DIR}/.." && pwd)"
+REPO_DIR="$(cd "${SCRIPT_DIR}/../.." && pwd)"
 
 cd "${REPO_DIR}"
 
@@ -22,7 +22,7 @@ if [ ! -d ".krewire/build" ]; then
 fi
 
 echo "=== 2. Running Portal Verification Suite ==="
-python3 "${SCRIPT_DIR}/verify_portal.py"
+python3 "${REPO_DIR}/scripts/py/verify_portal.py"
 
 echo "=== 3. Validating Route Manifest ==="
 if [ ! -f ".krewire/build/route_manifest.json" ]; then
