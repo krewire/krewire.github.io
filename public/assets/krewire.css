@@ -740,7 +740,7 @@ html[data-theme="dark"] .navbar,
   display: none;
 }
 
-@media (min-width: 768px) {
+@media (min-width: 1024px) {
   .nav-menu,
   div.nav-menu,
   nav.nav-menu,
