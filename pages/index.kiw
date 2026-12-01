@@ -54,7 +54,7 @@ layout: Landing
 
 <span class="c"># scaffold a new project</span>
 <span class="s">$ krew new my-app && cd my-app</span>
-<span class="k">✓ scaffolded Krewire workspace (krewire.yaml + go.work)</span>
+<span class="k">✓ scaffolded zero-config Krewire workspace (go.mod + pages/)</span>
 
 <span class="c"># start live reload dev server</span>
 <span class="s">$ krew dev</span>

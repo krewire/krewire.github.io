@@ -52,12 +52,12 @@ The portal avoids heavy frontend frameworks (React, Vue, or Webpack/Vite). All D
 
 ### 3. Internationalization (i18n) Engine
 - Client-side language switcher dynamically swaps dictionary strings without page reloads.
-- Default locale and fallback locale are managed via `krewire.yaml` (`default_locale: "en"`).
+- Default locale and fallback locale are managed via zero-configuration conventions (`default_locale: "en"`).
 
 ---
 
 ## Deployment & Hosting Model
 
 - Production build output is published to GitHub Pages.
-- Clean routing with base URL `/` configured in `krewire.yaml`.
+- Clean routing with base URL `/` configured via directory conventions or CLI flags.
 - Fast CDN delivery via GitHub's edge network with automatic TLS/SSL certificate provisioning.

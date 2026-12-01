@@ -8,7 +8,7 @@ The portal is published at **https://open.krewire.com/** (GitHub Pages hosting v
 
 ## Repository Overview
 
-- **Workload Kind**: `site` (declared in `krewire.yaml`).
+- **Workload Kind**: `site` (declared via directory conventions or CLI flags).
 - **Build Engine**: `krew build` (powered by `ui/kiw` and `web/ssg`).
 - **Target Platform**: GitHub Pages (`gh-pages` branch).
 - **Go Module Requirement**: None (`go.mod` is not needed for `site` workloads).
@@ -19,7 +19,6 @@ The portal is published at **https://open.krewire.com/** (GitHub Pages hosting v
 
 ```
 krewire.github.io/
-├── krewire.yaml           # Devtool configuration (kind, nav, theme tokens, i18n)
 ├── pages/                 # File-based routes (index.kiw → /)
 ├── layouts/               # SSG layouts (Base.kiw shell, Landing.kiw)
 ├── lang/                  # Bilingual localization dictionaries

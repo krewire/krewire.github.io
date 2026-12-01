@@ -2,7 +2,7 @@
 
 Official community portal (published at **https://open.krewire.com/**) — the community front door for the Krewire digital SDLC ecosystem: a canonical start path, contributor guidance, community channels, and sponsorship information.
 
-- **Stack:** `krewire.yaml` (kind `site`, `build.base: "/"`) + `pages/*.kiw` + `layouts/*.kiw` → `krew build` → `.krewire/build` (pure site mode, no `go.mod` needed).
+- **Stack:** zero-configuration conventions (kind `site`, `build.base: "/"`) + `pages/*.kiw` + `layouts/*.kiw` → `krew build` → `.krewire/build` (pure site mode, no `go.mod` needed).
 - **Design:** Contributor & sponsorship portal, theme toggle (`auto`/`light`/`dark`) via `localStorage`, bilingual i18n (`en`/`id`), scoped CSS (`data-kiw-*`), theme color tokens.
 - **Purpose:** Start-here path to a first project, contributor onboarding, public repository matrix, quality gates, and transparent support information.
 
