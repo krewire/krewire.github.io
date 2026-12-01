@@ -3,8 +3,8 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    image: krewire-oss:latest
-    container_name: krewire-oss
+    image: krewire-open:latest
+    container_name: krewire-open
     restart: unless-stopped
     ports:
       - "127.0.0.1:8095:80"

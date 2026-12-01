@@ -1,7 +1,7 @@
 # ── Stage: serve ──────────────────────────────────────────────────────────────
 FROM nginx:alpine@sha256:df221db836e1754089190208cee7eeda94f233197056426eda74a43ab1abeac2
 
-LABEL org.opencontainers.image.title="krewire-oss" \
+LABEL org.opencontainers.image.title="krewire-open" \
       org.opencontainers.image.description="Krewire Community & Open Source portal" \
       org.opencontainers.image.source="https://github.com/krewire/krewire.github.io" \
       org.opencontainers.image.version="v0.2.0" \
