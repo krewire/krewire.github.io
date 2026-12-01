@@ -6,7 +6,7 @@ Official community portal (published at **https://open.krewire.com/**) — the c
 - **Design:** Contributor & sponsorship portal, theme toggle (`auto`/`light`/`dark`) via `localStorage`, bilingual i18n (`en`/`id`), scoped CSS (`data-kiw-*`), theme color tokens.
 - **Purpose:** Start-here path to a first project, contributor onboarding, public repository matrix, quality gates, and transparent support information.
 
-## Role in the 11-Repository Ecosystem
+## Role in the 12-Repository Ecosystem
 
 | Destination | What lives there |
 | :--- | :--- |
@@ -14,6 +14,13 @@ Official community portal (published at **https://open.krewire.com/**) — the c
 | **[krewire.com](https://krewire.com/docs)** (`krewire/krewire.com`) | Canonical documentation: installation, quickstart, guides, CLI reference (EN/ID). |
 | **[krewire/krewire](https://github.com/krewire/krewire)** | Foundational pure-Go core monorepo (35 domain modules without root `go.mod`). |
 | **[krewire/hub](https://github.com/krewire/hub)** | Official Port & Adapter repository for third-party software and external database drivers. |
+
+## Quality Gates
+
+Verify site compilation before submitting changes:
+```bash
+krew build
+```
 
 ## License
 
