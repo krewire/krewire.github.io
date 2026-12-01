@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <title>{title}</title>
-  <meta name="description" content="The community front door for the Krewire open-source ecosystem: a canonical path to your first project, contributor guidance, and transparent support information.">
+  <meta name="description" content="The open-source portal for the Krewire ecosystem: modular Go libraries, UI framework, AI agent engine, and developer CLI — 100% MIT-licensed.">
   <link rel="canonical" href="https://open.krewire.com/">
   <link rel="icon" href="{basePath}favicon.svg" type="image/svg+xml">
   <link rel="icon" href="{basePath}favicon.ico" type="image/x-icon">
@@ -13,100 +13,87 @@
   <link rel="icon" href="{basePath}favicon-16x16.png" sizes="16x16" type="image/png">
   <link rel="apple-touch-icon" sizes="180x180" href="{basePath}apple-touch-icon.png">
   <link rel="manifest" href="{basePath}site.webmanifest">
-  <link rel="stylesheet" href="/assets/krewire.css">
-  <script src="/assets/krewire.js" defer></script>
   <meta name="theme-color" content="#0B1F3B">
 
   <!-- OpenGraph -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="{title}">
-  <meta property="og:description" content="The community front door for the Krewire open-source ecosystem: a canonical path to your first project, contributor guidance, and transparent support information.">
+  <meta property="og:description" content="The open-source portal for the Krewire ecosystem: modular Go libraries, UI framework, AI agent engine, and developer CLI — 100% MIT-licensed.">
   <meta property="og:image" content="https://open.krewire.com/assets/images/krewire-with-mark-h-dark.png">
   <meta property="og:url" content="https://open.krewire.com/">
-  <meta property="og:site_name" content="Krewire Community">
+  <meta property="og:site_name" content="Krewire Open Source">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="{title}">
-  <meta name="twitter:description" content="The community front door for the Krewire open-source ecosystem: a canonical path to your first project, contributor guidance, and transparent support information.">
+  <meta name="twitter:description" content="The open-source portal for the Krewire ecosystem: modular Go libraries, UI framework, AI agent engine, and developer CLI — 100% MIT-licensed.">
 </head>
-<body class="w-full min-w-0 flex flex-col min-h-screen">
+<body class="kui-w-full kui-min-w-0 kui-flex kui-flex-col kui-min-h-screen kui-bg-bg kui-text-fg">
 
   <!-- NAVBAR (Krewire UI) -->
-  <Navbar BrandName="Krewire" BrandBadge="Community" BrandHref="{basePath}" showLangToggle=true gitHubURL="https://github.com/krewire" showEcosystemMenu=true>
-    <a href="#start" class="text-sm font-bold text-fg dark:text-fg-dark px-3 py-1.5 rounded-md hover:bg-bg-2 dark:hover:bg-bg-dark-2 hover:text-primary transition-all duration-150" data-i18n="nav.start">Start Here</a>
-    <a href="#privileges" class="text-sm font-bold text-fg dark:text-fg-dark px-3 py-1.5 rounded-md hover:bg-bg-2 dark:hover:bg-bg-dark-2 hover:text-primary transition-all duration-150" data-i18n="nav.privileges">Why Contribute</a>
-    <a href="#pathways" class="text-sm font-bold text-fg dark:text-fg-dark px-3 py-1.5 rounded-md hover:bg-bg-2 dark:hover:bg-bg-dark-2 hover:text-primary transition-all duration-150" data-i18n="nav.pathways">Pathways &amp; Repos</a>
-    <a href="#guide" class="text-sm font-bold text-fg dark:text-fg-dark px-3 py-1.5 rounded-md hover:bg-bg-2 dark:hover:bg-bg-dark-2 hover:text-primary transition-all duration-150" data-i18n="nav.guide">Contributor Guide</a>
-    <a href="#standards" class="text-sm font-bold text-fg dark:text-fg-dark px-3 py-1.5 rounded-md hover:bg-bg-2 dark:hover:bg-bg-dark-2 hover:text-primary transition-all duration-150" data-i18n="nav.standards">Quality Gates</a>
-    <a href="#sponsorship" class="text-sm font-bold text-fg dark:text-fg-dark px-3 py-1.5 rounded-md hover:bg-bg-2 dark:hover:bg-bg-dark-2 hover:text-primary transition-all duration-150" data-i18n="nav.sponsorship">Support</a>
-    <a href="https://github.com/krewire/krewire.com/discussions" target="_blank" rel="noopener" class="text-sm font-bold text-fg dark:text-fg-dark px-3 py-1.5 rounded-md hover:bg-bg-2 dark:hover:bg-bg-dark-2 hover:text-primary transition-all duration-150"><span>💬</span> <span data-i18n="nav.discussions">Discussions ↗</span></a>
+  <Navbar BrandName="Krewire" BrandBadge="Open Source" BrandHref="{basePath}" showLangToggle=true gitHubURL="https://github.com/krewire">
+    <a href="#start" class="kui-text-sm kui-font-semibold kui-text-fg kui-px-3 kui-py-1.5 kui-rounded-md hover:kui-bg-subtle hover:kui-text-primary" data-i18n="nav.start">Start Here</a>
+    <a href="#privileges" class="kui-text-sm kui-font-semibold kui-text-fg kui-px-3 kui-py-1.5 kui-rounded-md hover:kui-bg-subtle hover:kui-text-primary" data-i18n="nav.privileges">Contribute</a>
+    <a href="#pathways" class="kui-text-sm kui-font-semibold kui-text-fg kui-px-3 kui-py-1.5 kui-rounded-md hover:kui-bg-subtle hover:kui-text-primary" data-i18n="nav.pathways">Repositories</a>
+    <a href="#standards" class="kui-text-sm kui-font-semibold kui-text-fg kui-px-3 kui-py-1.5 kui-rounded-md hover:kui-bg-subtle hover:kui-text-primary" data-i18n="nav.standards">Quality Gates</a>
+    <a href="#sponsorship" class="kui-text-sm kui-font-semibold kui-text-fg kui-px-3 kui-py-1.5 kui-rounded-md hover:kui-bg-subtle hover:kui-text-primary" data-i18n="nav.sponsorship">Support</a>
+    <a href="https://github.com/krewire/krewire.com/discussions" target="_blank" rel="noopener" class="kui-text-sm kui-font-semibold kui-text-fg kui-px-3 kui-py-1.5 kui-rounded-md hover:kui-bg-subtle hover:kui-text-primary" data-i18n="nav.discussions">Discussions ↗</a>
+    <div slot="mobile">
+      <div class="kui-flex kui-flex-col kui-gap-1">
+        <a href="#start" class="kui-text-sm kui-font-semibold kui-text-fg kui-px-3 kui-py-2 kui-rounded-md hover:kui-bg-subtle" data-i18n="nav.start">Start Here</a>
+        <a href="#privileges" class="kui-text-sm kui-font-semibold kui-text-fg kui-px-3 kui-py-2 kui-rounded-md hover:kui-bg-subtle" data-i18n="nav.privileges">Contribute</a>
+        <a href="#pathways" class="kui-text-sm kui-font-semibold kui-text-fg kui-px-3 kui-py-2 kui-rounded-md hover:kui-bg-subtle" data-i18n="nav.pathways">Repositories</a>
+        <a href="#standards" class="kui-text-sm kui-font-semibold kui-text-fg kui-px-3 kui-py-2 kui-rounded-md hover:kui-bg-subtle" data-i18n="nav.standards">Quality Gates</a>
+        <a href="#sponsorship" class="kui-text-sm kui-font-semibold kui-text-fg kui-px-3 kui-py-2 kui-rounded-md hover:kui-bg-subtle" data-i18n="nav.sponsorship">Support</a>
+        <a href="https://github.com/krewire/krewire.com/discussions" target="_blank" rel="noopener" class="kui-text-sm kui-font-semibold kui-text-fg kui-px-3 kui-py-2 kui-rounded-md hover:kui-bg-subtle" data-i18n="nav.discussions">Discussions ↗</a>
+      </div>
+    </div>
   </Navbar>
 
   <!-- PAGE CONTENT -->
-  <main id="main" class="w-full min-w-0 flex-1 max-w-none">{content}</main>
+  <main id="main" class="kui-w-full kui-min-w-0 kui-flex-1">{content}</main>
 
   <!-- FOOTER (Krewire UI) -->
-  <Footer variant="full" version={version} showEcosystemFooter=true />
+  <Footer>
+    <div class="kui-grid kui-grid-cols-1 sm:kui-grid-cols-2 lg:kui-grid-cols-4 kui-gap-8 kui-pb-8 kui-border-b kui-border-border-subtle">
+      <div>
+        <div class="kui-mb-2.5">
+          <Brand name="Krewire" href="/" hide-badge=true />
+        </div>
+        <p class="kui-text-sm kui-text-muted kui-leading-relaxed kui-m-0">The Open-Source Pure-Go Digital SDLC Ecosystem. MIT-licensed, secure, sustainable, and scalable.</p>
+      </div>
+      <div class="kui-flex kui-flex-col kui-gap-2">
+        <strong class="kui-text-xs kui-font-bold kui-tracking-wider kui-uppercase kui-text-fg kui-mb-1">Open Source</strong>
+        <a href="https://github.com/krewire/krewire" target="_blank" rel="noopener" class="kui-text-sm kui-text-muted hover:kui-text-primary">Krewire Libs</a>
+        <a href="https://github.com/krewire/hub" target="_blank" rel="noopener" class="kui-text-sm kui-text-muted hover:kui-text-primary">Krewire Hub</a>
+        <a href="https://github.com/krewire/ui" target="_blank" rel="noopener" class="kui-text-sm kui-text-muted hover:kui-text-primary">Krewire UI</a>
+        <a href="https://github.com/krewire/agent" target="_blank" rel="noopener" class="kui-text-sm kui-text-muted hover:kui-text-primary">Krewire Agent</a>
+        <a href="https://github.com/krewire/krew" target="_blank" rel="noopener" class="kui-text-sm kui-text-muted hover:kui-text-primary">Krewire Krew</a>
+      </div>
+      <div class="kui-flex kui-flex-col kui-gap-2">
+        <strong class="kui-text-xs kui-font-bold kui-tracking-wider kui-uppercase kui-text-fg kui-mb-1">Platform</strong>
+        <a href="https://dash.krewire.com" target="_blank" rel="noopener" class="kui-text-sm kui-text-muted hover:kui-text-primary">Krewire Dash</a>
+        <a href="https://cloud.krewire.com" target="_blank" rel="noopener" class="kui-text-sm kui-text-muted hover:kui-text-primary">Krewire Cloud</a>
+        <a href="https://auth.krewire.com" target="_blank" rel="noopener" class="kui-text-sm kui-text-muted hover:kui-text-primary">Krewire Auth</a>
+      </div>
+      <div class="kui-flex kui-flex-col kui-gap-2">
+        <strong class="kui-text-xs kui-font-bold kui-tracking-wider kui-uppercase kui-text-fg kui-mb-1">Resources</strong>
+        <a href="https://krewire.com/docs" target="_blank" rel="noopener" class="kui-text-sm kui-text-muted hover:kui-text-primary">Documentation</a>
+        <a href="https://krewire.com/mcp" target="_blank" rel="noopener" class="kui-text-sm kui-text-muted hover:kui-text-primary">Public MCP</a>
+        <a href="https://krewire.com/ui/playground" target="_blank" rel="noopener" class="kui-text-sm kui-text-muted hover:kui-text-primary">UI Playground</a>
+        <a href="https://github.com/krewire/krewire.com/discussions" target="_blank" rel="noopener" class="kui-text-sm kui-text-muted hover:kui-text-primary">Discussions</a>
+      </div>
+    </div>
+    <div class="kui-pt-6 kui-flex kui-flex-wrap kui-items-center kui-justify-between kui-gap-3 kui-text-xs kui-text-muted">
+      <span>© 2026 Krewire Contributors · MIT Open Core</span>
+      <span>Built 100% with Krewire &amp; Krewire UI</span>
+    </div>
+  </Footer>
 </body>
 </html>
 
 <style>
-/* Canonical Krewire Design System tokens */
-:root {
-  --primary: #39D353;
-  --primary-content: #0B1F3B;
-  --secondary: #00D1C1;
-  --secondary-content: #0B1F3B;
-  --accent: #FF3B2E;
-  --accent-content: #ffffff;
-  --bg: #FAF8F4;
-  --bg-2: #f2ede4;
-  --fg: #0B1F3B;
-  --muted: #57677d;
-  --border: #0B1F3B;
-  --border-subtle: rgba(11,31,59,.18);
-  --pop-border: 2.5px solid var(--border);
-  --pop-border-thin: 2px solid var(--border);
-  --pop-shadow: 4px 4px 0px var(--border);
-  --pop-shadow-lg: 6px 6px 0px var(--border);
-  --pop-shadow-sm: 2px 2px 0px var(--border);
-  --dot-color: rgba(11,31,59,.08);
-  --radius: 14px;
-  --shadow: var(--pop-shadow);
-  --success: #39D353;
-  --warning: #ffb703;
-  --error: #FF3B2E;
-  --info: #00D1C1;
-  --show-sun: inline;
-  --show-moon: none;
-}
-:root[data-theme="dark"], html[data-theme="dark"], .dark {
-  --primary: #39D353 !important;
-  --primary-content: #0B1F3B !important;
-  --secondary: #112646 !important;
-  --secondary-content: #FAF8F4 !important;
-  --bg: #0B1F3B;
-  --bg-2: #112646;
-  --fg: #FAF8F4;
-  --muted: #9ab0ce;
-  --border: #FAF8F4;
-  --border-subtle: rgba(250,248,244,.2);
-  --pop-border: 2.5px solid var(--border);
-  --pop-border-thin: 2px solid var(--border);
-  --pop-shadow: 4px 4px 0px var(--border);
-  --pop-shadow-lg: 6px 6px 0px var(--border);
-  --pop-shadow-sm: 2px 2px 0px var(--border);
-  --dot-color: rgba(250,248,244,.09);
-  --shadow: var(--pop-shadow);
-  --show-sun: none;
-  --show-moon: inline;
-}
-
 #main {
-  width: 100% !important;
-  max-width: 100% !important;
-  min-width: 0 !important;
   overflow: clip;
 }
 
@@ -130,7 +117,6 @@
   }
 }
 
-/* Container & Spacing System */
 .container-site {
   margin-left: auto !important;
   margin-right: auto !important;
@@ -151,12 +137,6 @@
   .container-site {
     padding-left: 2.5rem !important;
     padding-right: 2.5rem !important;
-  }
-}
-@media (min-width: 1280px) {
-  .container-site {
-    padding-left: 3rem !important;
-    padding-right: 3rem !important;
   }
 }
 </style>

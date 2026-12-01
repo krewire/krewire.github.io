@@ -1,56 +1,33 @@
 project:
   name: "krewire.github.io"
-  version: "v0.1.0"
+  version: "v0.2.0"
   author: "Krewire Contributors"
 
 build:
   output: ".krewire/build"
   base: "/"
 
-title: "Krewire Community — Get Started, Contribute & Support"
-description: "The community front door for the Krewire open-source ecosystem: a canonical path to your first project, contributor guidance, and transparent support information."
+title: "Krewire Open Source — Build, Contribute & Sustain"
+description: "The open-source portal for the Krewire ecosystem: modular Go libraries, UI framework, AI agent engine, and developer CLI — 100% MIT-licensed."
+
 nav:
   - text: "Start Here"
     url: "#start"
-  - text: "Why Contribute"
+  - text: "Contribute"
     url: "#privileges"
-  - text: "Pathways & Repos"
+  - text: "Repositories"
     url: "#pathways"
-  - text: "Contributor Guide"
-    url: "#guide"
   - text: "Quality Gates"
     url: "#standards"
   - text: "Support"
     url: "#sponsorship"
-  - text: "AI Boost"
-    url: "#boost"
-  - text: "GitHub Org"
-    url: "https://github.com/krewire"
-footer: "© 2026 Krewire Contributors — An open-source collective based in Indonesia. Built 100% with Krewire site workload."
+  - text: "Discussions"
+    url: "https://github.com/krewire/krewire.com/discussions"
+
+footer: "© 2026 Krewire Contributors — Built 100% with Krewire & Krewire UI."
+
 theme:
   default: "auto"
-  light:
-    primary: "#39D353"
-    primary-content: "#0B1F3B"
-    secondary: "#00D1C1"
-    secondary-content: "#0B1F3B"
-    accent: "#FF3B2E"
-    accent-content: "#ffffff"
-    base-1: "#FAF8F4"
-    base-1-content: "#0B1F3B"
-    base-2: "#f2ede4"
-    base-2-content: "#57677d"
-  dark:
-    primary: "#39D353"
-    primary-content: "#0B1F3B"
-    secondary: "#00D1C1"
-    secondary-content: "#0B1F3B"
-    accent: "#FF3B2E"
-    accent-content: "#ffffff"
-    base-1: "#0B1F3B"
-    base-1-content: "#FAF8F4"
-    base-2: "#112646"
-    base-2-content: "#9ab0ce"
 
 i18n:
   default_locale: "en"
@@ -58,8 +35,9 @@ i18n:
   base_path: "lang"
   locales:
     - "en"
-    - "id"
 
 auto_assets:
   bundle: true
 
+styles:
+  prefix: "kui-"
