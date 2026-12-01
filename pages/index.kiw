@@ -13,7 +13,7 @@ layout: Landing
     <div class="kui-flex kui-flex-col lg:kui-grid lg:kui-grid-cols-2 lg:kui-items-center kui-gap-10 lg:kui-gap-16">
 
       <!-- Copy -->
-      <div class="kui-min-w-0 kui-w-full kui-flex kui-flex-col kui-items-start">
+      <div class="kui-min-w-0 kui-w-full kui-flex kui-flex-col kui-items-start" data-kui-reveal="fade-up">
         <div class="kui-mb-5">
           <Badge Variant="primary" dot=true>
             <span data-i18n="hero.eyebrow">OPEN-SOURCE COLLECTIVE · MIT LICENSE · PURE GO</span>
@@ -49,7 +49,7 @@ layout: Landing
       </div>
 
       <!-- Showcase -->
-      <div class="kui-min-w-0 kui-w-full">
+      <div class="kui-min-w-0 kui-w-full" data-kui-reveal="zoom-in" data-kui-delay="100">
         <CodeWindow title="krew — open source quickstart">
 <span class="c"># install the unified krew CLI</span>
 <span class="s">$ curl -fsSL https://krewire.com/scripts/install.sh | sh</span>
@@ -67,7 +67,7 @@ layout: Landing
     </div>
 
     <!-- Open Source Metrics Strip -->
-    <div class="kui-grid kui-grid-cols-2 lg:kui-grid-cols-4 kui-gap-4 sm:kui-gap-6 kui-mt-12 sm:kui-mt-14">
+    <div class="kui-grid kui-grid-cols-2 lg:kui-grid-cols-4 kui-gap-4 sm:kui-gap-6 kui-mt-12 sm:kui-mt-14" data-kui-reveal="fade-up" data-kui-delay="140">
       <Stat label="Open Source Repos" value="8+" subtitle="Libs, Hub, UI, TUI, Agent, Krew, Sites" positive=true change="MIT Core" />
       <Stat label="Modular Go Libs" value="35" subtitle="100% Go stdlib, zero root go.mod" positive=true change="Krewire Libs" />
       <Stat label="Krewire UI" value="11" subtitle="Scoped KrewireCSS, KrewireJS &amp; .kiw" positive=true change="Any Project" />
@@ -81,7 +81,7 @@ layout: Landing
      ===================================================================== -->
 <section id="trust" class="kui-w-full kui-bg-subtle kui-py-7 kui-border-b kui-border-border-subtle">
   <div class="container-site">
-    <div class="kui-flex kui-flex-wrap kui-items-center kui-justify-between kui-gap-y-3 kui-gap-x-4">
+    <div class="kui-flex kui-flex-wrap kui-items-center kui-justify-between kui-gap-y-3 kui-gap-x-4" data-kui-reveal="fade-in">
       <Badge Variant="primary" Class="kui-shrink-0"><span data-i18n="trust.label">Community &amp; Stewardship Baseline</span></Badge>
       <div class="kui-flex kui-flex-wrap kui-items-center kui-text-xs sm:kui-text-sm kui-font-semibold kui-text-muted kui-gap-y-2 kui-gap-x-4">
         <span data-i18n-html="trust.indonesia_html"><b class="kui-text-fg">Born in</b> Indonesia</span>
@@ -101,13 +101,13 @@ layout: Landing
      ===================================================================== -->
 <section id="start" class="kui-w-full kui-bg-bg section-py kui-border-b kui-border-border-subtle">
   <div class="container-site">
-    <div class="kui-max-w-3xl kui-mx-auto kui-text-center kui-mb-12 sm:kui-mb-14">
+    <div class="kui-max-w-3xl kui-mx-auto kui-text-center kui-mb-12 sm:kui-mb-14" data-kui-reveal="fade-up">
       <Badge Variant="primary" Class="kui-mb-4"><span data-i18n="start.badge">Start Here</span></Badge>
       <h2 class="kui-text-3xl sm:kui-text-4xl kui-font-extrabold kui-tracking-tight kui-mb-4 kui-text-fg" data-i18n="start.title">From Discovery to Your First Contribution</h2>
       <p class="kui-text-base kui-text-muted kui-leading-relaxed" data-i18n="start.lead">Everything you need to install the toolchain, explore the architecture, and land your first pull request.</p>
     </div>
 
-    <div class="kui-grid kui-grid-cols-1 sm:kui-grid-cols-2 lg:kui-grid-cols-4 kui-gap-5">
+    <div class="kui-grid kui-grid-cols-1 sm:kui-grid-cols-2 lg:kui-grid-cols-4 kui-gap-5" data-kui-reveal="fade-up" data-kui-delay="80">
       <Card title="1. Install krew" subtitle="Single static binary">
         <p class="kui-text-sm kui-text-muted kui-leading-relaxed kui-mb-4">Install the unified CLI via <code class="code-inline">install.sh</code> or <code class="code-inline">go install</code> with zero Node.js or CGO requirements.</p>
         <Button Variant="outline" Size="sm" Href="https://krewire.com/docs/getting-started">Install Guide →</Button>
@@ -133,13 +133,13 @@ layout: Landing
      ===================================================================== -->
 <section id="privileges" class="kui-w-full kui-bg-subtle section-py kui-border-b kui-border-border-subtle">
   <div class="container-site">
-    <div class="kui-max-w-3xl kui-mx-auto kui-text-center kui-mb-12 sm:kui-mb-14">
+    <div class="kui-max-w-3xl kui-mx-auto kui-text-center kui-mb-12 sm:kui-mb-14" data-kui-reveal="fade-up">
       <Badge Variant="primary" Class="kui-mb-4"><span data-i18n="privileges.badge">Why Contribute</span></Badge>
       <h2 class="kui-text-3xl sm:kui-text-4xl kui-font-extrabold kui-tracking-tight kui-mb-4 kui-text-fg" data-i18n="privileges.title">Why Build in the Open with Krewire</h2>
       <p class="kui-text-base kui-text-muted kui-leading-relaxed">Clear engineering invariants, transparent reviews, and permanent MIT licensing on core layers.</p>
     </div>
 
-    <div class="kui-grid kui-grid-cols-1 md:kui-grid-cols-3 kui-gap-6 kui-mb-10">
+    <div class="kui-grid kui-grid-cols-1 md:kui-grid-cols-3 kui-gap-6 kui-mb-10" data-kui-reveal="fade-up" data-kui-delay="80">
       <Card title="Permanent MIT Core" badge="Open Core">
         <p class="kui-text-sm kui-text-muted kui-leading-relaxed kui-m-0">Layer 0 through Layer 3 (Krewire Libs, Hub, UI, TUI, Agent, Krew) remain 100% MIT-licensed forever with zero feature paywalls.</p>
       </Card>
@@ -207,17 +207,17 @@ layout: Landing
      ===================================================================== -->
 <section id="pathways" class="kui-w-full kui-bg-bg section-py kui-border-b kui-border-border-subtle">
   <div class="container-site">
-    <div class="kui-max-w-3xl kui-mx-auto kui-text-center kui-mb-12 sm:kui-mb-14">
+    <div class="kui-max-w-3xl kui-mx-auto kui-text-center kui-mb-12 sm:kui-mb-14" data-kui-reveal="fade-up">
       <Badge Variant="primary" Class="kui-mb-4"><span data-i18n="pathways.badge">Open Source Repositories</span></Badge>
       <h2 class="kui-text-3xl sm:kui-text-4xl kui-font-extrabold kui-tracking-tight kui-mb-4 kui-text-fg" data-i18n="pathways.title">Public Repositories &amp; Ownership</h2>
       <p class="kui-text-base kui-text-muted kui-leading-relaxed">Every public repository follows the pure multi-module <code class="code-inline">go.work</code> layout with zero root <code class="code-inline">go.mod</code>.</p>
     </div>
 
-    <div class="kui-max-w-2xl kui-mx-auto kui-mb-10">
+    <div class="kui-max-w-2xl kui-mx-auto kui-mb-10" data-kui-reveal="fade-up" data-kui-delay="60">
       <Terminal Command="git clone https://github.com/krewire/krewire.git && cd krewire && go test ./..." Class="kui-w-full" />
     </div>
 
-    <div class="kui-grid kui-grid-cols-1 md:kui-grid-cols-2 lg:kui-grid-cols-3 kui-gap-5">
+    <div class="kui-grid kui-grid-cols-1 md:kui-grid-cols-2 lg:kui-grid-cols-3 kui-gap-5" data-kui-reveal="fade-up" data-kui-delay="120">
       <Card title="Krewire Libs" badge="MIT · Layer 1–2" subtitle="github.com/krewire/krewire">
         <p class="kui-text-sm kui-text-muted kui-mb-4">35 modular Go stdlib libraries: model, errs, lifecycle, web, orm, cache, sec, router, workgraph, book.</p>
         <div class="kui-flex kui-flex-wrap kui-gap-2">
@@ -274,13 +274,13 @@ layout: Landing
      ===================================================================== -->
 <section id="standards" class="kui-w-full kui-bg-subtle section-py kui-border-b kui-border-border-subtle">
   <div class="container-site">
-    <div class="kui-max-w-3xl kui-mx-auto kui-text-center kui-mb-12">
+    <div class="kui-max-w-3xl kui-mx-auto kui-text-center kui-mb-12" data-kui-reveal="fade-up">
       <Badge Variant="primary" Class="kui-mb-4"><span data-i18n="standards.badge">Quality Gates</span></Badge>
       <h2 class="kui-text-3xl sm:kui-text-4xl kui-font-extrabold kui-tracking-tight kui-mb-4 kui-text-fg" data-i18n="standards.title">Four Mandatory Verification Gates</h2>
       <p class="kui-text-base kui-text-muted kui-leading-relaxed">Every pull request across all repositories must pass these four checks before merge.</p>
     </div>
 
-    <div class="kui-grid kui-grid-cols-1 sm:kui-grid-cols-2 lg:kui-grid-cols-4 kui-gap-5 kui-mb-10">
+    <div class="kui-grid kui-grid-cols-1 sm:kui-grid-cols-2 lg:kui-grid-cols-4 kui-gap-5 kui-mb-10" data-kui-reveal="fade-up" data-kui-delay="80">
       <Card title="1. Formatting" subtitle="gofmt -l .">
         <p class="kui-text-sm kui-text-muted kui-m-0">Zero unformatted files across the touched module tree.</p>
       </Card>
@@ -306,13 +306,13 @@ layout: Landing
      ===================================================================== -->
 <section id="sponsorship" class="kui-w-full kui-bg-bg section-py kui-border-b kui-border-border-subtle">
   <div class="container-site">
-    <div class="kui-max-w-3xl kui-mx-auto kui-text-center kui-mb-12">
+    <div class="kui-max-w-3xl kui-mx-auto kui-text-center kui-mb-12" data-kui-reveal="fade-up">
       <Badge Variant="primary" Class="kui-mb-4"><span data-i18n="sponsorship.badge">Support Krewire</span></Badge>
       <h2 class="kui-text-3xl sm:kui-text-4xl kui-font-extrabold kui-tracking-tight kui-mb-4 kui-text-fg" data-i18n="sponsorship.title">Sustainable Open Source, Zero Paywalls</h2>
       <p class="kui-text-base kui-text-muted kui-leading-relaxed">Contributions of code, bug reports, documentation, and sponsorships directly fund long-term maintenance.</p>
     </div>
 
-    <div class="kui-grid kui-grid-cols-1 md:kui-grid-cols-3 kui-gap-6">
+    <div class="kui-grid kui-grid-cols-1 md:kui-grid-cols-3 kui-gap-6" data-kui-reveal="fade-up" data-kui-delay="80">
       <Card title="Contribute Code &amp; Docs" badge="Engineering">
         <p class="kui-text-sm kui-text-muted kui-leading-relaxed kui-mb-4">Fix bugs, add tests, expand .kiw components, or improve English &amp; Indonesian documentation.</p>
         <Button Variant="outline" Size="sm" Href="https://github.com/krewire">Explore GitHub Org →</Button>
@@ -333,7 +333,7 @@ layout: Landing
      FINAL CTA
      ===================================================================== -->
 <section class="kui-w-full kui-bg-subtle section-py">
-  <div class="container-site kui-text-center kui-max-w-2xl kui-mx-auto">
+  <div class="container-site kui-text-center kui-max-w-2xl kui-mx-auto" data-kui-reveal="fade-up">
     <h2 class="kui-text-3xl sm:kui-text-4xl kui-font-extrabold kui-tracking-tight kui-mb-4 kui-text-fg">Ready to Build with Krewire?</h2>
     <p class="kui-text-base kui-text-muted kui-mb-8">Fork a repository, run the 4 quality gates, and ship software built to last a decade.</p>
     <div class="kui-flex kui-flex-wrap kui-items-center kui-justify-center kui-gap-4">
