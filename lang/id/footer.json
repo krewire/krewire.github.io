@@ -23,7 +23,7 @@
   "docs_title": "Dokumentasi",
   "ecosystem_title": "Platform Ekosistem",
   "guides_title": "Arsitektur & Panduan",
-  "tagline_html": "One Ecosystem. Every Workload.<br>Satu CLI <code class=\"code-inline\">krew</code>, satu konfigurasi <code class=\"code-inline\">krewire.yaml</code>.",
+  "tagline_html": "One Ecosystem. Every Workload.<br>Satu CLI <code class=\"code-inline\">krew</code>, konvensi zero-config.",
   "badge": "Go Terkompilasi · Bebas Kembung",
   "copyright_html": "© 2026 Krewire Team — Dibangun dengan Krewire & DSL .kiw.",
   "project_title": "Proyek",
