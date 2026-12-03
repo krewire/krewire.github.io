@@ -1,24 +1,9 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
+<!DOCTYPE html><html lang="en" data-kiw-layout="Redirect"><head>
   <meta charset="utf-8"/>
   <title>Redirecting...</title>
-  <script>
-    (function() {
-      var path = window.location.pathname;
-      var search = window.location.search;
-      var hash = window.location.hash;
-      if (path.endsWith('.html')) return;
-      if (path.endsWith('/')) {
-        var withoutSlash = path.slice(0, -1);
-        window.location.href = withoutSlash + '.html' + search + hash;
-        return;
-      }
-      window.location.href = path + '.html' + search + hash;
-    })();
-  </script>
-</head>
+  <script src="/404-redirect.js"></script>
+<link rel="stylesheet" href="/assets/krewire.css?v=dbb70ca8"/><script src="/assets/krewire.js?v=8f50eae6"></script></head>
 <body>
-  <p>Redirecting...</p>
-</body>
-</html>
+  <p data-kiw-component="page:/404:body">Redirecting...</p>
+
+</body></html>
