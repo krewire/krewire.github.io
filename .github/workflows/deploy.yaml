@@ -230,6 +230,7 @@ jobs:
         with:
           name: site-build-${{ needs.gate.outputs.deploy_sha }}
           path: .krewire/build
+          include-hidden-files: true
           retention-days: 3
           if-no-files-found: error
 
