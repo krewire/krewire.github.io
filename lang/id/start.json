@@ -1,6 +1,7 @@
 {
   "badge": "Mulai di Sini",
   "title": "Dari Mengenal Krewire hingga Proyek Pertama Anda",
+  "lead": "Semua yang Anda perlukan untuk memasang toolchain, menjelajahi arsitektur, dan mengirimkan pull request pertama Anda.",
   "subtitle": "Portal ini adalah pintu masuk komunitas. Portal ini tidak memuat dokumentasi teknis: instalasi, quickstart, dan panduan referensi ada di krewire.com dan dipelihara bersama repositori inti. Ikuti empat langkah berikut secara berurutan.",
   "s1_title": "Pahami Krewire",
   "s1_desc": "Baca ikhtisar untuk memahami apa itu Krewire, prinsip desainnya, dan jenis workload yang didukung.",

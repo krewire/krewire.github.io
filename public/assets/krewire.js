@@ -453,6 +453,7 @@ var translations = {
     "start": {
       "badge": "Start Here",
       "title": "From Discovery to Your First Krewire Project",
+      "lead": "Everything you need to install the toolchain, explore the architecture, and land your first pull request.",
       "subtitle": "This portal is the community front door. It does not host technical documentation: installation, the quickstart, and reference guides live on krewire.com and are maintained alongside the core repository. Follow these four steps in order.",
       "s1_title": "Understand Krewire",
       "s1_desc": "Read the overview to learn what Krewire is, its design principles, and which workload kinds it supports.",
@@ -752,6 +753,7 @@ var translations = {
     "start": {
       "badge": "Mulai di Sini",
       "title": "Dari Mengenal Krewire hingga Proyek Pertama Anda",
+      "lead": "Semua yang Anda perlukan untuk memasang toolchain, menjelajahi arsitektur, dan mengirimkan pull request pertama Anda.",
       "subtitle": "Portal ini adalah pintu masuk komunitas. Portal ini tidak memuat dokumentasi teknis: instalasi, quickstart, dan panduan referensi ada di krewire.com dan dipelihara bersama repositori inti. Ikuti empat langkah berikut secara berurutan.",
       "s1_title": "Pahami Krewire",
       "s1_desc": "Baca ikhtisar untuk memahami apa itu Krewire, prinsip desainnya, dan jenis workload yang didukung.",
