@@ -1,6 +1,6 @@
 # Contributing to krewire.github.io
 
-Guidelines for contributing to the **Krewire Community Portal** (`github.com/krewire/krewire.github.io`).
+Guidelines for contributing to the **Krewire Community Portal** (`github.com/krewire/krewire.github.io`, ecosystem docs at [https://krewire.com](https://krewire.com)).
 
 > All code, comments, docstrings, commit messages, and documentation are strictly in **English**.
 
