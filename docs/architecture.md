@@ -1,63 +1,9 @@
-# Architecture of Krewire Community Portal
+# Ecosystem Architecture
 
-This document outlines the architectural components, build mechanics, and publishing model of the **`krewire.github.io`** repository.
+Krewire is a Go-first polyglot SDLC ecosystem separated cleanly into:
 
----
-
-## High-Level Architecture
-
-The community portal is a static site (`site` workload) designed for speed, zero server maintenance, and seamless hosting on GitHub Pages.
-
-```
-                      +-----------------------------+
-                      |   Source Files              |
-                      |  - pages/index.kiw          |
-                      |  - layouts/Base.kiw         |
-                      |  - layouts/Landing.kiw      |
-                      |  - lang/{en,id}/*.json      |
-                      |  - public/ assets           |
-                      +--------------+--------------+
-                                     |
-                                     v
-                      +-----------------------------+
-                      |          krew build         |
-                      |  - ui/kiw (template parser)|
-                      |  - web/ssg (generator)  |
-                      +--------------+--------------+
-                                     |
-                                     v
-                      +-----------------------------+
-                      |     .krewire/build/         |
-                      |  index.html, assets, JSON   |
-                      +--------------+--------------+
-                                     |
-                                     v
-                      +-----------------------------+
-                      |     GitHub Pages Engine     |
-                      |  Published to gh-pages      |
-                      +-----------------------------+
-```
-
----
-
-## Architectural Principles
-
-### 1. Minimalistic & Framework-Free
-The portal avoids heavy frontend frameworks (React, Vue, or Webpack/Vite). All DOM templating and scoping happen at build time inside `krew`, resulting in raw HTML/CSS/vanilla JS with instant load times and small transfer sizes.
-
-### 2. Layout & Shell Separation
-- **`layouts/Base.kiw`**: Outer HTML shell with `<head>`, meta tags, theme-color metadata, favicons, navbar, and sidebar scaffolding.
-- **`layouts/Landing.kiw`**: Layout customized for landing pages with hero areas, section anchors, and structured footer.
-- **`pages/index.kiw`**: Declarative sections for community content and interactive widgets.
-
-### 3. Internationalization (i18n) Engine
-- Client-side language switcher dynamically swaps dictionary strings without page reloads.
-- Default locale and fallback locale are managed via zero-configuration conventions (`default_locale: "en"`).
-
----
-
-## Deployment & Hosting Model
-
-- Production build output is published to GitHub Pages.
-- Clean routing with base URL `/` configured via directory conventions or CLI flags.
-- Fast CDN delivery via GitHub's edge network with automatic TLS/SSL certificate provisioning.
+1. **Krewire Libraries** — Unopinionated, zero-bloat modular libraries across Go (`https://github.com/krewire/go`, `go.krewire.com/*`), TypeScript (`https://github.com/krewire/ts`, `@krewire/*`), Rust (`https://github.com/krewire/rs`), PHP (`https://github.com/krewire/php`), and Python (`https://github.com/krewire/py`).
+2. **Krewire Framework** (`https://github.com/krewire/krewire`) — Opinionated composite application framework built on Krewire Libraries.
+3. **Krewire Testing** (`https://github.com/krewire/test`) — PestPHP/Vitest-inspired polyglot testing framework.
+4. **Krewire Krew** (`https://github.com/krewire/krew`) — Unified developer CLI built on Krewire TUI.
+5. **Krewire UI & Krewire TUI** (`https://github.com/krewire/ui`, `https://github.com/krewire/tui`) — Polyglot UI and TUI systems consuming `krewire/go` and `krewire/ts`.
