@@ -8,7 +8,7 @@ This guide explains how to develop, preview, and build the **`krewire.github.io`
 
 1. **`krew` CLI**: Built from the `krew` repository:
    ```bash
-   cd /home/krewire/workspace/krewire/krew
+   cd https://github.com/krewire/krew
    go build -o ../bin/krew ./cmd/krew
    ```
 2. **Git**: Configured for interacting with the repository.
@@ -23,7 +23,7 @@ This guide explains how to develop, preview, and build the **`krewire.github.io`
 Compile the portal into `.krewire/build/`:
 
 ```bash
-cd /home/krewire/workspace/krewire/krewire.github.io
+cd https://github.com/krewire/go.github.io
 krew build
 ```
 
