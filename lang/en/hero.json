@@ -1,9 +1,9 @@
 {
-  "eyebrow": "◈ OPEN-SOURCE COLLECTIVE · BORN IN INDONESIA · FOR THE WORLD",
-  "title_html": "Build with Krewire. Contribute Code.<br>Empower Indonesian Engineers.",
-  "lead": "Krewire is an open-source movement engineered in Indonesia to turn builders from software consumers into world-class creators. Its modular Go libraries are MIT-licensed and free to use, and community support helps sustain long-term maintenance.",
-  "cta_contribute": "Start Contributing",
+  "eyebrow": "POLYGLOT OPEN-SOURCE · GO-FIRST · MIT LICENSE",
+  "title_html": "Go-First Polyglot SDLC.<br>Modular Libraries to Production.",
+  "lead": "Krewire is an open-source polyglot ecosystem anchored in Go (go.krewire.com) with modular libraries for TypeScript, Rust, PHP, and Python—paired with Krewire Framework, Krewire Testing, Krew CLI, UI, and TUI.",
+  "cta_contribute": "Explore Repositories",
   "cta_sponsor": "Support Krewire",
-  "meta": "100% Open Source Core (MIT) · Community-Owned · Independent Infrastructure · AI-Assisted Synergy",
+  "meta": "100% Open Source Core (MIT) · go.krewire.com Registry · Zero Runtime Bloat · AI-Native Engineering",
   "cta_start": "Get Started →"
 }
