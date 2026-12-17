@@ -11,9 +11,9 @@ Official open-source community launchpad and ecosystem registry for **Krewire** 
 - **Krewire UI**: [krewire/ui](https://github.com/krewire/ui)
 - **Krewire TUI**: [krewire/tui](https://github.com/krewire/tui)
 
-## Build & Verify
+## Build & Verify (100% Krewire Framework)
 
 ```bash
-krew build
-bash scripts/sh/verify_portal.sh
+cd site && gofmt -l . && go vet ./... && CGO_ENABLED=0 go build ./... && go test -v ./... && go run ./cmd/site --root .. --build
+cd .. && bash scripts/sh/verify_portal.sh
 ```

@@ -29,7 +29,7 @@ layout: Landing
 
         <p class="kui-w-full kui-text-sm sm:kui-text-base md:kui-text-lg kui-text-muted kui-leading-relaxed kui-mb-7"
            data-i18n="hero.lead">
-          Krewire is an open-source polyglot ecosystem anchored in Go (go.krewire.com) with modular libraries for TypeScript, Rust, PHP, and Python—paired with Krewire Framework, Krewire Testing, Krew CLI, UI, and TUI.
+          Krewire is an open-source polyglot ecosystem anchored in Go (go.krewire.com) with modular libraries for TypeScript, Rust, PHP, and Python—unified by Krewire Framework (Libraries + TUI + UI + Test) and one CLI krew, with zero vendor lock-in.
         </p>
 
         <div class="kui-w-full kui-mb-8">
@@ -48,16 +48,16 @@ layout: Landing
 
       <!-- Showcase -->
       <div class="kui-min-w-0 kui-w-full" data-kui-reveal="zoom-in" data-kui-delay="100">
-        <CodeWindow title="krewire — polyglot quickstart">
+        <CodeWindow title="krewire — unified framework quickstart">
 <span class="c"># 1. Import modular Go libraries from go.krewire.com</span>
 <span class="s">$ go get go.krewire.com/core/errors go.krewire.com/web/router</span>
 
-<span class="c"># 2. Or compose full apps with Krewire Framework</span>
+<span class="c"># 2. Compose Libraries + TUI + UI + Test via Krewire Framework</span>
 <span class="s">$ go get github.com/krewire/krewire</span>
 
-<span class="c"># 3. Test with Pest/Vitest ergonomics in Go &amp; TypeScript</span>
-<span class="s">$ go get github.com/krewire/test</span>
-<span class="k">✓ Expect(t, app).ToEqual(...) · Zero-dependency core</span>
+<span class="c"># 3. Run builds, UI/TUI previews, and tests via one CLI</span>
+<span class="s">$ krew test &amp;&amp; krew build</span>
+<span class="k">✓ Zero vendor lock-in · Swappable adapters · 100% MIT Core</span>
         </CodeWindow>
       </div>
     </div>
