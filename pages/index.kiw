@@ -1,6 +1,6 @@
 ---
-title: "Krewire Open Source — Build, Contribute & Sustain"
-description: "The open-source portal for the Krewire ecosystem: modular Go libraries, UI framework, AI agent engine, and developer CLI — 100% MIT-licensed."
+title: "Krewire Open Source — Polyglot SDLC Ecosystem"
+description: "The open-source portal for the Krewire polyglot SDLC ecosystem: modular Go, TypeScript, Rust, PHP, and Python libraries, Krewire Framework, Krewire Testing, Krew, UI, and TUI — 100% MIT-licensed."
 layout: Landing
 ---
 
@@ -16,24 +16,24 @@ layout: Landing
       <div class="kui-min-w-0 kui-w-full kui-flex kui-flex-col kui-items-start" data-kui-reveal="fade-up">
         <div class="kui-mb-5">
           <Badge Variant="primary" dot=true>
-            <span data-i18n="hero.eyebrow">OPEN-SOURCE COLLECTIVE · MIT LICENSE · PURE GO</span>
+            <span data-i18n="hero.eyebrow">POLYGLOT OPEN-SOURCE · GO-FIRST · MIT LICENSE</span>
           </Badge>
         </div>
 
         <h1 class="kui-font-extrabold kui-tracking-tight kui-leading-tight kui-text-fg kui-break-words kui-mb-5"
             style="font-size:clamp(30px,6vw,54px); letter-spacing:-0.04em"
             data-i18n-html="hero.title_html">
-          Build with Krewire. Contribute Code.<br class="kui-hidden sm:kui-inline">
-          <span class="kui-text-primary">Empower Open Source Engineers.</span>
+          Go-First Polyglot SDLC.<br class="kui-hidden sm:kui-inline">
+          <span class="kui-text-primary">Modular Libraries to Production.</span>
         </h1>
 
         <p class="kui-w-full kui-text-sm sm:kui-text-base md:kui-text-lg kui-text-muted kui-leading-relaxed kui-mb-7"
            data-i18n="hero.lead">
-          Krewire is an open-source movement building modular Go libraries, a framework-agnostic UI system, an autonomous AI agent runtime, and a unified developer CLI — MIT-licensed and engineered to run on minimal hardware.
+          Krewire is an open-source polyglot ecosystem anchored in Go (go.krewire.com) with modular libraries for TypeScript, Rust, PHP, and Python—paired with Krewire Framework, Krewire Testing, Krew CLI, UI, and TUI.
         </p>
 
         <div class="kui-w-full kui-mb-8">
-          <Terminal Command="curl -fsSL https://krewire.com/scripts/install.sh | sh" Class="kui-w-full" />
+          <Terminal Command="go get go.krewire.com/core/errors" Class="kui-w-full" />
         </div>
 
         <div class="kui-w-full sm:kui-w-auto kui-flex kui-flex-wrap kui-items-center kui-gap-4 kui-mb-5">
@@ -42,34 +42,32 @@ layout: Landing
         </div>
 
         <p class="kui-text-xs kui-font-semibold kui-text-muted" data-i18n="hero.meta">
-          100% Open Source Core (MIT) · CGO_ENABLED=0 · Zero Paywalls on Core · AI-Assisted Synergy
+          100% Open Source Core (MIT) · go.krewire.com Registry · Zero Runtime Bloat · AI-Native Engineering
         </p>
       </div>
 
       <!-- Showcase -->
       <div class="kui-min-w-0 kui-w-full" data-kui-reveal="zoom-in" data-kui-delay="100">
-        <CodeWindow title="krew — open source quickstart">
-<span class="c"># install the unified krew CLI</span>
-<span class="s">$ curl -fsSL https://krewire.com/scripts/install.sh | sh</span>
+        <CodeWindow title="krewire — polyglot quickstart">
+<span class="c"># 1. Import modular Go libraries from go.krewire.com</span>
+<span class="s">$ go get go.krewire.com/core/errors go.krewire.com/web/router</span>
 
-<span class="c"># scaffold a new project</span>
-<span class="s">$ krew new my-app && cd my-app</span>
-<span class="k">✓ scaffolded zero-config Krewire workspace (go.mod + pages/)</span>
+<span class="c"># 2. Or compose full apps with Krewire Framework</span>
+<span class="s">$ go get github.com/krewire/krewire</span>
 
-<span class="c"># start live reload dev server</span>
-<span class="s">$ krew dev</span>
-<span class="k">⚡ ready on http://localhost:8080</span>
-<span class="c"># 100% MIT Open Core · Built for Builders</span>
+<span class="c"># 3. Test with Pest/Vitest ergonomics in Go &amp; TypeScript</span>
+<span class="s">$ go get github.com/krewire/test</span>
+<span class="k">✓ Expect(t, app).ToEqual(...) · Zero-dependency core</span>
         </CodeWindow>
       </div>
     </div>
 
     <!-- Open Source Metrics Strip -->
     <div class="kui-grid kui-grid-cols-2 lg:kui-grid-cols-4 kui-gap-4 sm:kui-gap-6 kui-mt-12 sm:kui-mt-14" data-kui-reveal="fade-up" data-kui-delay="140">
-      <Stat label="Open Source Repos" value="8+" subtitle="Libs, Hub, UI, TUI, Agent, Krew, Sites" positive=true change="MIT Core" />
-      <Stat label="Modular Go Libs" value="35" subtitle="100% Go stdlib, zero root go.mod" positive=true change="Krewire Libs" />
-      <Stat label="Krewire UI" value="11" subtitle="Scoped KrewireCSS, KrewireJS &amp; .kiw" positive=true change="Any Project" />
-      <Stat label="CGO Footprint" value="0" subtitle="Single static binary, 10–30 MB RAM" positive=true change="Pure Go" />
+      <Stat label="Language Ecosystems" value="5" subtitle="Go, TypeScript, Rust, PHP, Python" positive=true change="Polyglot" />
+      <Stat label="Go Registry Modules" value="85" subtitle="go.krewire.com/* (CGO_ENABLED=0)" positive=true change="krewire/go" />
+      <Stat label="Core Products" value="6" subtitle="Libs, Framework, Test, Krew, UI, TUI" positive=true change="MIT Core" />
+      <Stat label="Third-Party Bloat" value="0" subtitle="Stdlib-first &amp; zero-dep defaults" positive=true change="Sustainable" />
     </div>
   </div>
 </section>
@@ -102,24 +100,24 @@ layout: Landing
     <div class="kui-max-w-3xl kui-mx-auto kui-text-center kui-mb-12 sm:kui-mb-14" data-kui-reveal="fade-up">
       <Badge Variant="primary" Class="kui-mb-4"><span data-i18n="start.badge">Start Here</span></Badge>
       <h2 class="kui-text-3xl sm:kui-text-4xl kui-font-extrabold kui-tracking-tight kui-mb-4 kui-text-fg" data-i18n="start.title">From Discovery to Your First Contribution</h2>
-      <p class="kui-text-base kui-text-muted kui-leading-relaxed" data-i18n="start.lead">Everything you need to install the toolchain, explore the architecture, and land your first pull request.</p>
+      <p class="kui-text-base kui-text-muted kui-leading-relaxed" data-i18n="start.lead">Everything you need to install the toolchain, explore the polyglot libraries, and ship your first pull request.</p>
     </div>
 
     <div class="kui-grid kui-grid-cols-1 sm:kui-grid-cols-2 lg:kui-grid-cols-4 kui-gap-5" data-kui-reveal="fade-up" data-kui-delay="80">
-      <Card title="1. Install krew" subtitle="Single static binary">
-        <p class="kui-text-sm kui-text-muted kui-leading-relaxed kui-mb-4">Install the unified CLI via <code class="code-inline">install.sh</code> or <code class="code-inline">go install</code> with zero Node.js or CGO requirements.</p>
+      <Card title="1. Install Krew" subtitle="Unified CLI">
+        <p class="kui-text-sm kui-text-muted kui-leading-relaxed kui-mb-4">Install the single static <code class="code-inline">krew</code> binary built on Krewire TUI with zero CGO dependencies.</p>
         <Button Variant="outline" Size="sm" Href="https://krewire.com/docs/getting-started">Install Guide →</Button>
       </Card>
-      <Card title="2. Explore Architecture" subtitle="6-Layer Pyramid">
-        <p class="kui-text-sm kui-text-muted kui-leading-relaxed kui-mb-4">Learn how downward-only dependencies and Port &amp; Adapter boundaries keep every module clean.</p>
-        <Button Variant="outline" Size="sm" Href="https://krewire.com/docs/architecture">Architecture →</Button>
+      <Card title="2. Pick Libraries" subtitle="Go · TS · RS · PHP · PY">
+        <p class="kui-text-sm kui-text-muted kui-leading-relaxed kui-mb-4">Import modular packages via <code class="code-inline">go.krewire.com/*</code>, <code class="code-inline">@krewire/*</code>, Cargo, Composer, or PyPI.</p>
+        <Button Variant="outline" Size="sm" Href="https://go.krewire.com">Go Registry →</Button>
       </Card>
-      <Card title="3. Pick an Issue" subtitle="Good first issues">
-        <p class="kui-text-sm kui-text-muted kui-leading-relaxed kui-mb-4">Filter starter tasks across Krewire Libs, Krewire UI, Krewire Agent, or documentation chapters.</p>
+      <Card title="3. Compose &amp; Test" subtitle="Framework + Testing">
+        <p class="kui-text-sm kui-text-muted kui-leading-relaxed kui-mb-4">Assemble production services with <code class="code-inline">krewire/krewire</code> and verify with <code class="code-inline">krewire/test</code>.</p>
         <Button Variant="outline" Size="sm" Href="#pathways">Browse Repos →</Button>
       </Card>
-      <Card title="4. Join Discussions" subtitle="RFCs &amp; Q&amp;A">
-        <p class="kui-text-sm kui-text-muted kui-leading-relaxed kui-mb-4">Propose ideas, ask architectural questions, and collaborate directly with maintainers.</p>
+      <Card title="4. AI-Native Synergy" subtitle="AGENTS.md + MCP">
+        <p class="kui-text-sm kui-text-muted kui-leading-relaxed kui-mb-4">Every repo ships with <code class="code-inline">AGENTS.md</code>, <code class="code-inline">.mcp.json</code>, and <code class="code-inline">llms.txt</code> for autonomous coding agents.</p>
         <Button Variant="outline" Size="sm" Href="https://github.com/krewire/krewire.com/discussions">Discussions ↗</Button>
       </Card>
     </div>
@@ -134,67 +132,67 @@ layout: Landing
     <div class="kui-max-w-3xl kui-mx-auto kui-text-center kui-mb-12 sm:kui-mb-14" data-kui-reveal="fade-up">
       <Badge Variant="primary" Class="kui-mb-4"><span data-i18n="privileges.badge">Why Contribute</span></Badge>
       <h2 class="kui-text-3xl sm:kui-text-4xl kui-font-extrabold kui-tracking-tight kui-mb-4 kui-text-fg" data-i18n="privileges.title">Why Build in the Open with Krewire</h2>
-      <p class="kui-text-base kui-text-muted kui-leading-relaxed">Clear engineering invariants, transparent reviews, and permanent MIT licensing on core layers.</p>
+      <p class="kui-text-base kui-text-muted kui-leading-relaxed">Clear separation between Libraries and Framework, transparent reviews, and permanent MIT licensing.</p>
     </div>
 
     <div class="kui-grid kui-grid-cols-1 md:kui-grid-cols-3 kui-gap-6 kui-mb-10" data-kui-reveal="fade-up" data-kui-delay="80">
-      <Card title="Permanent MIT Core" badge="Open Core">
-        <p class="kui-text-sm kui-text-muted kui-leading-relaxed kui-m-0">Layer 0 through Layer 3 (Krewire Libs, Hub, UI, TUI, Agent, Krew) remain 100% MIT-licensed forever with zero feature paywalls.</p>
+      <Card title="Libraries vs. Framework" badge="Clean Boundary">
+        <p class="kui-text-sm kui-text-muted kui-leading-relaxed kui-m-0">Krewire Libraries (<code class="code-inline">go</code>, <code class="code-inline">ts</code>, <code class="code-inline">rs</code>, <code class="code-inline">php</code>, <code class="code-inline">py</code>) are unopinionated building blocks; <code class="code-inline">krewire/krewire</code> is the opinionated composite framework.</p>
       </Card>
       <Card title="Strict Quality Gates" badge="Engineering">
-        <p class="kui-text-sm kui-text-muted kui-leading-relaxed kui-m-0">Every contribution is verified by <code class="code-inline">gofmt</code>, <code class="code-inline">go vet</code>, <code class="code-inline">go test</code>, and <code class="code-inline">CGO_ENABLED=0</code> builds.</p>
+        <p class="kui-text-sm kui-text-muted kui-leading-relaxed kui-m-0">Every change passes language-native gates: <code class="code-inline">gofmt/go vet/CGO_ENABLED=0</code>, <code class="code-inline">tsc</code>, <code class="code-inline">cargo clippy</code>, and unit test suites.</p>
       </Card>
-      <Card title="AI-Assisted Workflow" badge="MCP Ready">
-        <p class="kui-text-sm kui-text-muted kui-leading-relaxed kui-m-0">Run <code class="code-inline">krew mcp</code> or connect to <code class="code-inline">krewire.com/mcp</code> to give your coding agent live architectural rules.</p>
+      <Card title="AI-Native Engineering" badge="MCP + llms.txt">
+        <p class="kui-text-sm kui-text-muted kui-leading-relaxed kui-m-0">Connect coding agents via <code class="code-inline">.mcp.json</code> (<code class="code-inline">krewire.com/mcp</code> or <code class="code-inline">krew mcp</code>) and <code class="code-inline">llms.txt</code>.</p>
       </Card>
     </div>
 
     <!-- Interactive Pathway Selector powered by KrewireJS -->
     <div class="card" kui-data="{
-      track: 'go',
+      track: 'libs',
       tracks: {
-        go: {
-          title: 'Go Systems &amp; Libraries (Krewire Libs &amp; Hub)',
-          desc: 'Write pure-Go stdlib modules (web, orm, cache, sec, resilience) or Port &amp; Adapter drivers in Krewire Hub (sqlite, postgres, redis).',
-          url: 'https://github.com/krewire/krewire/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22',
-          cta: 'Browse Krewire Libs Issues →'
+        libs: {
+          title: 'Polyglot Krewire Libraries (go · ts · rs · php · py)',
+          desc: 'Contribute zero-bloat modular libraries across Go (85 modules under go.krewire.com/*), TypeScript (@krewire/*), Rust (krewire/rs), PHP (krewire/php), and Python (krewire/py).',
+          url: 'https://github.com/krewire/go/issues',
+          cta: 'Browse krewire/go Issues →'
         },
-        ui: {
-          title: 'UI Framework &amp; Frontend (Krewire UI)',
-          desc: 'Expand the .kiw component catalog, KrewireCSS utility engine, and Alpine-style KrewireJS reactive directives usable in any web project.',
+        framework: {
+          title: 'Krewire Framework &amp; Krewire Testing (krewire · test)',
+          desc: 'Build the composite fullstack runtime in krewire/krewire and expand PestPHP/Vitest-style BDD &amp; fluent assertions in krewire/test.',
+          url: 'https://github.com/krewire/krewire/issues',
+          cta: 'Browse Framework Issues →'
+        },
+        uitui: {
+          title: 'Polyglot UI &amp; TUI Systems (ui · tui)',
+          desc: 'Build .kiw design components and KrewireCSS/JS in krewire/ui, or interactive PromptIO &amp; ANSI primitives in krewire/tui (both consuming go &amp; ts).',
           url: 'https://github.com/krewire/ui/issues',
-          cta: 'Browse Krewire UI Issues →'
+          cta: 'Browse UI &amp; TUI Issues →'
         },
-        ai: {
-          title: 'AI Agents &amp; Tooling (Krewire Agent &amp; Krew)',
-          desc: 'Improve LLM provider drivers, ReAct tool loops, memory stores, or the krew CLI scaffolding, dev server, and build pipeline.',
-          url: 'https://github.com/krewire/agent/issues',
-          cta: 'Browse Krewire Agent Issues →'
-        },
-        docs: {
-          title: 'Documentation &amp; Guides (krewire.com &amp; open.krewire.com)',
-          desc: 'Author tutorials, improve Indonesian/English i18n chapters, and verify runnable code examples across the docs portal.',
-          url: 'https://github.com/krewire/krewire.com/issues',
-          cta: 'Browse Documentation Issues →'
+        krew: {
+          title: 'Developer CLI &amp; Documentation (krew · krewire.com)',
+          desc: 'Improve the krew CLI toolchain (scaffolding, dev server, hermetic builds, MCP) and bilingual EN/ID documentation.',
+          url: 'https://github.com/krewire/krew/issues',
+          cta: 'Browse Krew CLI Issues →'
         }
       }
     }" kui-cloak>
       <div class="kui-flex kui-flex-col sm:kui-flex-row sm:kui-items-center kui-justify-between kui-gap-4 kui-mb-5">
         <div>
           <h3 class="kui-text-lg kui-font-bold kui-text-fg kui-m-0">Find Your Contribution Track</h3>
-          <p class="kui-text-xs kui-text-muted kui-m-0">Select your area of interest to jump directly to matching open issues.</p>
+          <p class="kui-text-xs kui-text-muted kui-m-0">Select a product track to jump directly to matching repositories.</p>
         </div>
         <div class="kui-flex kui-flex-wrap kui-gap-2">
-          <button type="button" class="btn btn-sm" :class="track === 'go' ? 'btn-primary' : 'btn-outline'" @click="track = 'go'">Go Libraries</button>
-          <button type="button" class="btn btn-sm" :class="track === 'ui' ? 'btn-primary' : 'btn-outline'" @click="track = 'ui'">UI &amp; CSS/JS</button>
-          <button type="button" class="btn btn-sm" :class="track === 'ai' ? 'btn-primary' : 'btn-outline'" @click="track = 'ai'">AI &amp; CLI</button>
-          <button type="button" class="btn btn-sm" :class="track === 'docs' ? 'btn-primary' : 'btn-outline'" @click="track = 'docs'">Docs &amp; i18n</button>
+          <button type="button" class="btn btn-sm" :class="track === 'libs' ? 'btn-primary' : 'btn-outline'" @click="track = 'libs'">Polyglot Libs</button>
+          <button type="button" class="btn btn-sm" :class="track === 'framework' ? 'btn-primary' : 'btn-outline'" @click="track = 'framework'">Framework &amp; Test</button>
+          <button type="button" class="btn btn-sm" :class="track === 'uitui' ? 'btn-primary' : 'btn-outline'" @click="track = 'uitui'">UI &amp; TUI</button>
+          <button type="button" class="btn btn-sm" :class="track === 'krew' ? 'btn-primary' : 'btn-outline'" @click="track = 'krew'">Krew CLI</button>
         </div>
       </div>
       <div class="kui-p-5 kui-rounded-xl kui-bg-bg-2 kui-border kui-border-border-subtle">
-        <h4 class="kui-font-bold kui-text-base kui-text-fg kui-mb-2 kui-m-0" kui-text="tracks[track].title">Go Systems &amp; Libraries (Krewire Libs &amp; Hub)</h4>
-        <p class="kui-text-sm kui-text-muted kui-mb-4 kui-leading-relaxed" kui-text="tracks[track].desc">Write pure-Go stdlib modules (web, orm, cache, sec, resilience) or Port &amp; Adapter drivers in Krewire Hub (sqlite, postgres, redis).</p>
-        <a class="btn btn-primary btn-sm" target="_blank" rel="noopener" :href="tracks[track].url" kui-text="tracks[track].cta">Browse Krewire Libs Issues →</a>
+        <h4 class="kui-font-bold kui-text-base kui-text-fg kui-mb-2 kui-m-0" kui-text="tracks[track].title">Polyglot Krewire Libraries (go · ts · rs · php · py)</h4>
+        <p class="kui-text-sm kui-text-muted kui-mb-4 kui-leading-relaxed" kui-text="tracks[track].desc">Contribute zero-bloat modular libraries across Go (85 modules under go.krewire.com/*), TypeScript (@krewire/*), Rust (krewire/rs), PHP (krewire/php), and Python (krewire/py).</p>
+        <a class="btn btn-primary btn-sm" target="_blank" rel="noopener" :href="tracks[track].url" kui-text="tracks[track].cta">Browse krewire/go Issues →</a>
       </div>
     </div>
   </div>
@@ -208,59 +206,61 @@ layout: Landing
     <div class="kui-max-w-3xl kui-mx-auto kui-text-center kui-mb-12 sm:kui-mb-14" data-kui-reveal="fade-up">
       <Badge Variant="primary" Class="kui-mb-4"><span data-i18n="pathways.badge">Open Source Repositories</span></Badge>
       <h2 class="kui-text-3xl sm:kui-text-4xl kui-font-extrabold kui-tracking-tight kui-mb-4 kui-text-fg" data-i18n="pathways.title">Public Repositories &amp; Ownership</h2>
-      <p class="kui-text-base kui-text-muted kui-leading-relaxed">Every public repository follows the pure multi-module <code class="code-inline">go.work</code> layout with zero root <code class="code-inline">go.mod</code>.</p>
+      <p class="kui-text-base kui-text-muted kui-leading-relaxed">Modular libraries across 5 languages, paired with composite frameworks and polyglot runtimes.</p>
     </div>
 
     <div class="kui-max-w-2xl kui-mx-auto kui-mb-10" data-kui-reveal="fade-up" data-kui-delay="60">
-      <Terminal Command="git clone https://github.com/krewire/krewire.git && cd krewire && go test ./..." Class="kui-w-full" />
+      <Terminal Command="git clone https://github.com/krewire/go.git && cd go && go test ./core/..." Class="kui-w-full" />
     </div>
 
     <div class="kui-grid kui-grid-cols-1 md:kui-grid-cols-2 lg:kui-grid-cols-3 kui-gap-5" data-kui-reveal="fade-up" data-kui-delay="120">
-      <Card title="Krewire Libs" badge="MIT · Layer 1–2" subtitle="github.com/krewire/krewire">
-        <p class="kui-text-sm kui-text-muted kui-mb-4">35 modular Go stdlib libraries: model, errs, lifecycle, web, orm, cache, sec, router, workgraph, book.</p>
+      <Card title="Krewire Go" badge="MIT · Primary" subtitle="github.com/krewire/go · go.krewire.com">
+        <p class="kui-text-sm kui-text-muted kui-mb-4">85 modular Go libraries across core, security, data, web, messaging, async, observability, ai, mcp, tui, ui, and krewire-go registry.</p>
         <div class="kui-flex kui-flex-wrap kui-gap-2">
-          <Button Variant="primary" Size="sm" Href="https://github.com/krewire/krewire/issues">Issues →</Button>
-          <Button Variant="outline" Size="sm" Href="https://github.com/krewire/krewire/blob/main/CONTRIBUTING.md">Contributing ↗</Button>
+          <Button Variant="primary" Size="sm" Href="https://github.com/krewire/go">Repository →</Button>
+          <Button Variant="outline" Size="sm" Href="https://go.krewire.com">Registry ↗</Button>
         </div>
       </Card>
 
-      <Card title="Krewire Hub" badge="MIT · Layer 2" subtitle="github.com/krewire/hub">
-        <p class="kui-text-sm kui-text-muted kui-mb-4">Port &amp; Adapter boundary for third-party drivers: sqlite, postgres, mysql, redis, svelte, tailwind, vue.</p>
+      <Card title="Polyglot Libraries" badge="MIT · TS/RS/PHP/PY" subtitle="krewire/ts · rs · php · py">
+        <p class="kui-text-sm kui-text-muted kui-mb-4">Zero-dependency modular libraries for TypeScript (@krewire/*), Rust (Cargo workspace), PHP (Composer PSR-4), and Python.</p>
         <div class="kui-flex kui-flex-wrap kui-gap-2">
-          <Button Variant="primary" Size="sm" Href="https://github.com/krewire/hub/issues">Issues →</Button>
-          <Button Variant="outline" Size="sm" Href="https://github.com/krewire/hub">Repository ↗</Button>
+          <Button Variant="primary" Size="sm" Href="https://github.com/krewire/ts">TS Repo →</Button>
+          <Button Variant="outline" Size="sm" Href="https://github.com/krewire/rs">Rust ↗</Button>
+          <Button Variant="outline" Size="sm" Href="https://github.com/krewire/php">PHP ↗</Button>
+          <Button Variant="outline" Size="sm" Href="https://github.com/krewire/py">Python ↗</Button>
         </div>
       </Card>
 
-      <Card title="Krewire UI" badge="MIT · Layer 2" subtitle="github.com/krewire/ui">
-        <p class="kui-text-sm kui-text-muted kui-mb-4">Framework-agnostic UI framework: 66 .kiw components, scoped KrewireCSS (kui-*), and Alpine-style KrewireJS.</p>
+      <Card title="Framework &amp; Testing" badge="MIT · Composite" subtitle="krewire/krewire · krewire/test">
+        <p class="kui-text-sm kui-text-muted kui-mb-4">Opinionated composite application framework (krewire/krewire) and PestPHP/Vitest-style polyglot testing framework (krewire/test).</p>
         <div class="kui-flex kui-flex-wrap kui-gap-2">
-          <Button Variant="primary" Size="sm" Href="https://github.com/krewire/ui/issues">Issues →</Button>
-          <Button Variant="outline" Size="sm" Href="https://github.com/krewire/ui/blob/main/README.md">README ↗</Button>
+          <Button Variant="primary" Size="sm" Href="https://github.com/krewire/krewire">Framework →</Button>
+          <Button Variant="outline" Size="sm" Href="https://github.com/krewire/test">Testing ↗</Button>
         </div>
       </Card>
 
-      <Card title="Krewire Agent" badge="MIT · Layer 2" subtitle="github.com/krewire/agent">
-        <p class="kui-text-sm kui-text-muted kui-mb-4">Autonomous ReAct agent engine, multi-provider LLM integrations (OpenAI, Anthropic, Gemini, Ollama), and tools.</p>
+      <Card title="Krewire UI" badge="MIT · Polyglot" subtitle="github.com/krewire/ui">
+        <p class="kui-text-sm kui-text-muted kui-mb-4">Polyglot UI runtime &amp; .kiw design system consuming go.krewire.com/ui/* and @krewire/ui*.</p>
         <div class="kui-flex kui-flex-wrap kui-gap-2">
-          <Button Variant="primary" Size="sm" Href="https://github.com/krewire/agent/issues">Issues →</Button>
-          <Button Variant="outline" Size="sm" Href="https://github.com/krewire/agent">Repository ↗</Button>
+          <Button Variant="primary" Size="sm" Href="https://github.com/krewire/ui">Repository →</Button>
+          <Button Variant="outline" Size="sm" Href="https://github.com/krewire/ui/issues">Issues ↗</Button>
         </div>
       </Card>
 
-      <Card title="Krewire Krew" badge="MIT · Layer 3" subtitle="github.com/krewire/krew">
-        <p class="kui-text-sm kui-text-muted kui-mb-4">Unified developer CLI: scaffolding, live reload, hermetic builds, CSS/JS tree-shaking, and native MCP server.</p>
+      <Card title="Krewire TUI" badge="MIT · Polyglot" subtitle="github.com/krewire/tui">
+        <p class="kui-text-sm kui-text-muted kui-mb-4">Polyglot TUI runtime &amp; interactive PromptIO suite (Intro, Note, Text, Confirm, Select, Table, Progress, Spinner).</p>
         <div class="kui-flex kui-flex-wrap kui-gap-2">
-          <Button Variant="primary" Size="sm" Href="https://github.com/krewire/krew/issues">Issues →</Button>
-          <Button Variant="outline" Size="sm" Href="https://github.com/krewire/krew">Repository ↗</Button>
+          <Button Variant="primary" Size="sm" Href="https://github.com/krewire/tui">Repository →</Button>
+          <Button Variant="outline" Size="sm" Href="https://github.com/krewire/tui/issues">Issues ↗</Button>
         </div>
       </Card>
 
-      <Card title="Portals &amp; TUI" badge="MIT · Layer 2 &amp; 5" subtitle="tui · krewire.com · open.krewire.com">
-        <p class="kui-text-sm kui-text-muted kui-mb-4">Zero-dependency ANSI terminal primitives (tui) plus the official documentation and open-source community portals.</p>
+      <Card title="Krewire Krew" badge="MIT · CLI Driver" subtitle="github.com/krewire/krew">
+        <p class="kui-text-sm kui-text-muted kui-mb-4">Unified developer CLI built on Krewire TUI: scaffolding, live reload, hermetic builds, conformance, and MCP server.</p>
         <div class="kui-flex kui-flex-wrap kui-gap-2">
-          <Button Variant="primary" Size="sm" Href="https://github.com/krewire/krewire.com/issues">Docs Issues →</Button>
-          <Button Variant="outline" Size="sm" Href="https://github.com/krewire/tui">TUI Repo ↗</Button>
+          <Button Variant="primary" Size="sm" Href="https://github.com/krewire/krew">Repository →</Button>
+          <Button Variant="outline" Size="sm" Href="https://github.com/krewire/krew/issues">Issues ↗</Button>
         </div>
       </Card>
     </div>
@@ -275,26 +275,26 @@ layout: Landing
     <div class="kui-max-w-3xl kui-mx-auto kui-text-center kui-mb-12" data-kui-reveal="fade-up">
       <Badge Variant="primary" Class="kui-mb-4"><span data-i18n="standards.badge">Quality Gates</span></Badge>
       <h2 class="kui-text-3xl sm:kui-text-4xl kui-font-extrabold kui-tracking-tight kui-mb-4 kui-text-fg" data-i18n="standards.title">Four Mandatory Verification Gates</h2>
-      <p class="kui-text-base kui-text-muted kui-leading-relaxed">Every pull request across all repositories must pass these four checks before merge.</p>
+      <p class="kui-text-base kui-text-muted kui-leading-relaxed">Every pull request across all repositories must pass its language-native verification gates before merge.</p>
     </div>
 
     <div class="kui-grid kui-grid-cols-1 sm:kui-grid-cols-2 lg:kui-grid-cols-4 kui-gap-5 kui-mb-10" data-kui-reveal="fade-up" data-kui-delay="80">
-      <Card title="1. Formatting" subtitle="gofmt -l .">
-        <p class="kui-text-sm kui-text-muted kui-m-0">Zero unformatted files across the touched module tree.</p>
+      <Card title="1. Formatting" subtitle="gofmt · cargo fmt">
+        <p class="kui-text-sm kui-text-muted kui-m-0">Zero unformatted files across Go, TypeScript, Rust, PHP, and Python trees.</p>
       </Card>
-      <Card title="2. Static Analysis" subtitle="go vet ./...">
-        <p class="kui-text-sm kui-text-muted kui-m-0">Clean static checks with exit code 0 and zero warnings.</p>
+      <Card title="2. Static Analysis" subtitle="go vet · tsc · clippy">
+        <p class="kui-text-sm kui-text-muted kui-m-0">Clean static checks and strict type checking with zero warnings.</p>
       </Card>
-      <Card title="3. Test Suite" subtitle="go test ./...">
+      <Card title="3. Test Suite" subtitle="go test · krewtest · node">
         <p class="kui-text-sm kui-text-muted kui-m-0">All unit, conformance, and layering invariant tests must pass.</p>
       </Card>
-      <Card title="4. Pure-Go Build" subtitle="CGO_ENABLED=0">
-        <p class="kui-text-sm kui-text-muted kui-m-0">Clean cross-platform compilation with zero C dependencies.</p>
+      <Card title="4. Zero-Bloat Build" subtitle="CGO_ENABLED=0">
+        <p class="kui-text-sm kui-text-muted kui-m-0">Clean cross-platform compilation with zero unnecessary third-party dependencies.</p>
       </Card>
     </div>
 
-    <Callout variant="info" title="Research-Driven Engineering &amp; Docs-as-Code">
-      Update corresponding documentation or ADRs in the same commit whenever you alter public APIs, CLI flags, or architectural invariants.
+    <Callout variant="info" title="AI-Native Engineering &amp; Docs-as-Code">
+      Update corresponding documentation, <code class="code-inline">AGENTS.md</code>, or <code class="code-inline">llms.txt</code> in the same commit whenever you alter public APIs or architectural invariants.
     </Callout>
   </div>
 </section>
@@ -312,7 +312,7 @@ layout: Landing
 
     <div class="kui-grid kui-grid-cols-1 md:kui-grid-cols-3 kui-gap-6" data-kui-reveal="fade-up" data-kui-delay="80">
       <Card title="Contribute Code &amp; Docs" badge="Engineering">
-        <p class="kui-text-sm kui-text-muted kui-leading-relaxed kui-mb-4">Fix bugs, add tests, expand .kiw components, or improve English &amp; Indonesian documentation.</p>
+        <p class="kui-text-sm kui-text-muted kui-leading-relaxed kui-mb-4">Contribute across Go, TypeScript, Rust, PHP, Python, or improve English &amp; Indonesian documentation.</p>
         <Button Variant="outline" Size="sm" Href="https://github.com/krewire">Explore GitHub Org →</Button>
       </Card>
       <Card title="Sponsor Maintenance" badge="Sponsorship">
@@ -320,7 +320,7 @@ layout: Landing
         <Button Variant="primary" Size="sm" Href="https://github.com/sponsors/krewire">GitHub Sponsors →</Button>
       </Card>
       <Card title="Adopt in Production" badge="Community">
-        <p class="kui-text-sm kui-text-muted kui-leading-relaxed kui-mb-4">Use Krewire Libs or Krewire UI in your projects and share real-world feedback in Discussions.</p>
+        <p class="kui-text-sm kui-text-muted kui-leading-relaxed kui-mb-4">Use Krewire Libraries, Framework, Testing, UI, or TUI in your projects and share feedback in Discussions.</p>
         <Button Variant="outline" Size="sm" Href="https://github.com/krewire/krewire.com/discussions">Share Feedback ↗</Button>
       </Card>
     </div>
@@ -333,7 +333,7 @@ layout: Landing
 <section class="kui-w-full kui-bg-subtle section-py">
   <div class="container-site kui-text-center kui-max-w-2xl kui-mx-auto" data-kui-reveal="fade-up">
     <h2 class="kui-text-3xl sm:kui-text-4xl kui-font-extrabold kui-tracking-tight kui-mb-4 kui-text-fg">Ready to Build with Krewire?</h2>
-    <p class="kui-text-base kui-text-muted kui-mb-8">Fork a repository, run the 4 quality gates, and ship software built to last a decade.</p>
+    <p class="kui-text-base kui-text-muted kui-mb-8">Fork a repository, run the quality gates, and ship polyglot software built to last.</p>
     <div class="kui-flex kui-flex-wrap kui-items-center kui-justify-center kui-gap-4">
       <Button Variant="primary" Size="lg" Href="https://github.com/krewire">Browse GitHub Org →</Button>
       <Button Variant="outline" Size="lg" Href="https://krewire.com/docs">Read Documentation</Button>
