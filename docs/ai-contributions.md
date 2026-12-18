@@ -88,7 +88,7 @@ Every AI-assisted contribution is subject to the identical, uncompromising quali
    CGO_ENABLED=0 go build ./... # Must compile cleanly without CGO
    ```
 4. **Gate 4: Layering & Dependency Invariants**:
-   - Code must respect the strict downward-only 6-layer pyramid architecture ([ADR-6CAB8C](https://github.com/krewire/krewire/blob/main/internal/docs/adr/ADR-6CAB8C-ecosystem-architecture-baseline.md)). No peer coupling or upward imports.
+   - Code must respect the strict downward-only 7-layer polyglot pyramid architecture ([ADR-001](https://github.com/krewire/internal/blob/main/docs/adr/ADR-001-ecosystem-architecture-and-pyramid-layering.md)). No peer coupling or upward imports.
 
 ---
 

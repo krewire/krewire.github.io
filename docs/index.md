@@ -8,10 +8,9 @@ The portal is published at **https://open.krewire.com/** (GitHub Pages hosting v
 
 ## Repository Overview
 
-- **Workload Kind**: `site` (declared via directory conventions or CLI flags).
-- **Build Engine**: `krew build` (powered by `ui/kiw` and `web/ssg`).
-- **Target Platform**: GitHub Pages (`gh-pages` branch).
-- **Go Module Requirement**: None (`go.mod` is not needed for `site` workloads).
+- **Framework**: Krewire Framework (`site/cmd/site`, `site/go.mod`, `site/go.work`).
+- **Build Engine**: `krew build` (powered by `go.krewire.com/ui/kiw` and `krewire` Framework).
+- **Target Platform**: GitHub Pages (`gh-pages` branch) and containerized static serving.
 
 ---
 
@@ -19,12 +18,15 @@ The portal is published at **https://open.krewire.com/** (GitHub Pages hosting v
 
 ```
 krewire.github.io/
+├── site/                  # Krewire Framework runtime & entrypoint (site/cmd/site, go.mod, go.work)
 ├── pages/                 # File-based routes (index.kiw → /)
-├── layouts/               # SSG layouts (Base.kiw shell, Landing.kiw)
+├── layouts/               # Page layouts (Base.kiw shell, Landing.kiw, Redirect.kiw)
 ├── lang/                  # Bilingual localization dictionaries
 │   ├── en/                # English translations
 │   └── id/                # Indonesian translations
 ├── public/                # Static assets (favicons, manifest, client assets)
+├── scripts/               # Parity, smoke, and build verification scripts
+├── docker/                # Container nginx config (with Dockerfile & docker-compose.yml)
 ├── docs/                  # Contributor and developer guides (this folder)
 └── AGENTS.md              # AI agent guidelines for this repository
 ```

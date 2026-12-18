@@ -2,8 +2,8 @@
 
 Agent guide for AI agents working inside the `krewire.github.io` repository.
 
-`krewire.github.io` is the community portal for contributors, guides, and sponsorships in the 12-repository Krewire ecosystem ([https://krewire.com](https://krewire.com)).
-It is built using the `site` kind (zero-configuration conventions, `pages/`, `layouts/`, `lang/`, `docs/`) with `.kiw` DSL and deployed via GitHub Pages.
+`krewire.github.io` is the community portal for contributors, guides, and sponsorships in the Krewire ecosystem ([https://krewire.com](https://krewire.com)).
+It is built on the Krewire Framework (`site/cmd/site`, `pages/`, `layouts/`, `lang/`, `docs/`) with `.kiw` DSL and deployed via `krew build` / GitHub Pages.
 
 ## Language
 

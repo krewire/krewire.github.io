@@ -6,13 +6,11 @@ This guide explains how to develop, preview, and build the **`krewire.github.io`
 
 ## Prerequisites
 
-1. **`krew` CLI**: Built from the `krew` repository:
+1. **`krew` CLI**: Installed from [github.com/krewire/krew](https://github.com/krewire/krew):
    ```bash
-   cd https://github.com/krewire/krew
-   go build -o ../bin/krew ./cmd/krew
+   go install github.com/krewire/krew/cli/cmd/krew@latest
    ```
-2. **Git**: Configured for interacting with the repository.
-3. **No Local Go Dependencies**: As a static site project, `krewire.github.io` runs directly via the `krew` devtool without needing a `go.mod` file.
+2. **Git & Go**: Configured for interacting with the repository (`site/go.mod` and `site/go.work`).
 
 ---
 
@@ -23,7 +21,8 @@ This guide explains how to develop, preview, and build the **`krewire.github.io`
 Compile the portal into `.krewire/build/`:
 
 ```bash
-cd https://github.com/krewire/go.github.io
+git clone https://github.com/krewire/krewire.github.io.git
+cd krewire.github.io
 krew build
 ```
 
@@ -59,11 +58,10 @@ Open `http://localhost:8080` in your web browser.
 ### Localization & Bilingual Parity (Single Source of Truth)
 
 - Content is localized across English (`en`) and Indonesian (`id`) with full 100% key parity.
-- Canonical localization dictionaries are stored strictly under `lang/en/portal.json` and `lang/id/portal.json`.
-- Root-level redundant files (`lang/en.json`, `lang/id.json`) are deprecated and removed to prevent overlapping sources of truth.
+- Canonical localization dictionaries are stored under `lang/en/` and `lang/id/` as modular JSON files (e.g. `community.json`, `boost.json`, `ecosystem.json`).
 - Fallback locale is configured as `en` via directory conventions or CLI flags.
 - The runtime client-side language switcher reads the synchronized dictionaries embedded in `public/assets/krewire.js` (`var translations = {...}`).
-- When adding or updating portal copy, update `lang/en/portal.json` and `lang/id/portal.json` first, then sync the embedded JSON in `public/assets/krewire.js`.
+- When adding or updating portal copy, update `lang/en/*.json` and `lang/id/*.json` first, then sync the embedded JSON in `public/assets/krewire.js`.
 
 ### Directory & Asset Ownership
 
