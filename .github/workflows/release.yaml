@@ -148,7 +148,6 @@ jobs:
       - name: Verify CLI installation
         run: |
           krew version
-          kiw version
 
       - name: Build Static Site
         run: |
@@ -209,7 +208,7 @@ jobs:
             - **Version**: `${{ needs.classify.outputs.version }}`
             - **Track**: `${{ needs.classify.outputs.track }}`
             - **Commit**: `${{ github.sha }}`
-            - **Distribution**: Static GitHub Pages Assets (`kiw build`)
+            - **Distribution**: Static GitHub Pages Assets (`krew build`)
             
             #### Checksums (SHA-256)
             ```

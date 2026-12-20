@@ -79,7 +79,6 @@ jobs:
       - name: Verify CLI installation
         run: |
           krew version
-          kiw version
 
       - name: Build Static Site
         run: |
@@ -141,7 +140,7 @@ jobs:
             - **Track**: `nightly`
             - **Commit**: `${{ github.sha }}`
             - **Build Date**: `$(date -u +"%Y-%m-%d %H:%M:%S UTC")`
-            - **Distribution**: Static GitHub Pages Assets (`kiw build`)
+            - **Distribution**: Static GitHub Pages Assets (`krew build`)
             
             #### Checksums (SHA-256)
             ```

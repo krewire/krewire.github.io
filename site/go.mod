@@ -3,9 +3,9 @@ module github.com/krewire/krewire.github.io/site
 go 1.27.3
 
 require (
-	github.com/krewire/krewire v0.0.0
-	github.com/krewire/test v0.0.0
-	go.krewire.com/web/router v0.0.0
+	github.com/krewire/krewire v0.1.0
+	github.com/krewire/test v0.1.0
+	go.krewire.com/web/router v0.1.0
 )
 
 replace (
