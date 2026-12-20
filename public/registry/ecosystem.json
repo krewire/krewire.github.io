@@ -1,12 +1,12 @@
 {
   "ecosystem": "krewire",
   "primary_language": "go",
-  "registry": "https://go.krewire.com",
+  "registry": "https://pkg.krewire.com",
   "products": [
     {
       "name": "Krewire Libraries (Go)",
       "repo": "https://github.com/krewire/go",
-      "import_prefix": "go.krewire.com/*",
+      "import_prefix": "pkg.krewire.com/go/*",
       "modules": 85,
       "license": "MIT"
     },

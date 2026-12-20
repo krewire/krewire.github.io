@@ -9,7 +9,7 @@ The portal is published at **https://open.krewire.com/** (GitHub Pages hosting v
 ## Repository Overview
 
 - **Framework**: Krewire Framework (`site/cmd/site`, `site/go.mod`, `site/go.work`).
-- **Build Engine**: `krew build` (powered by `go.krewire.com/ui/kiw` and `krewire` Framework).
+- **Build Engine**: `krew build` (powered by `pkg.krewire.com/go/ui/kiw` and `krewire` Framework).
 - **Target Platform**: GitHub Pages (`gh-pages` branch) and containerized static serving.
 
 ---

@@ -4,7 +4,7 @@ Official open-source community launchpad and ecosystem registry for **Krewire** 
 
 ## Polyglot Ecosystem Showcase
 
-- **Krewire Libraries**: [krewire/go](https://github.com/krewire/go) (`go.krewire.com/*`), [krewire/ts](https://github.com/krewire/ts) (`@krewire/*`), [krewire/rs](https://github.com/krewire/rs), [krewire/php](https://github.com/krewire/php), [krewire/py](https://github.com/krewire/py)
+- **Krewire Libraries**: [krewire/go](https://github.com/krewire/go) (`pkg.krewire.com/go/*`), [krewire/ts](https://github.com/krewire/ts) (`@krewire/*`), [krewire/rs](https://github.com/krewire/rs), [krewire/php](https://github.com/krewire/php), [krewire/py](https://github.com/krewire/py)
 - **Krewire Framework**: [krewire/krewire](https://github.com/krewire/krewire)
 - **Krewire Testing**: [krewire/test](https://github.com/krewire/test)
 - **Krewire Krew**: [krewire/krew](https://github.com/krewire/krew)
