@@ -267,7 +267,7 @@ def test_external_links(extractor: HTMLExtractor):
 # ─────────────────────────────────────────────────────────────────────────────
 def test_theme_engine_via_node():
     print("\n--- 5. Testing Theme Engine & Storage Fault-Tolerance (Node.js) ---")
-    js_path = os.path.join(PUBLIC_DIR, "assets", "krewire.js")
+    js_path = os.path.join(BUILD_DIR, "assets", "krewire.js")
     node_test = f"""
 const fs = require('fs');
 const vm = require('vm');
@@ -371,7 +371,7 @@ console.log('SUCCESS');
 # ─────────────────────────────────────────────────────────────────────────────
 def test_bilingual_switching_via_node():
     print("\n--- 6. Testing Bilingual DOM Switching Engine (Node.js) ---")
-    js_path = os.path.join(PUBLIC_DIR, "assets", "krewire.js")
+    js_path = os.path.join(BUILD_DIR, "assets", "krewire.js")
     node_test = f"""
 const fs = require('fs');
 const vm = require('vm');
