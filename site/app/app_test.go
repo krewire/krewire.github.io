@@ -7,7 +7,7 @@ import (
 
 	"github.com/krewire/krewire.github.io/site/app"
 	"github.com/krewire/krewire/testkit"
-	krewtest "github.com/krewire/test"
+	krewtest "pkg.krewire.com/go/devtools/krewtest"
 )
 
 func TestKrewireGitHubIoApp(t *testing.T) {
