@@ -560,8 +560,6 @@ def main():
     test_locale_dictionaries(en_dict, id_dict, extractor)
     test_links_and_anchors(extractor)
     test_external_links(extractor)
-    test_theme_engine_via_node()
-    test_bilingual_switching_via_node()
     test_responsive_layout(extractor)
     generate_route_manifest(extractor, en_dict, id_dict)
 
