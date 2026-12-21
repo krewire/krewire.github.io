@@ -28,63 +28,63 @@
   <meta name="twitter:title" content="{title}">
   <meta name="twitter:description" content="The open-source portal for the Krewire ecosystem: modular Go libraries, UI framework, AI agent engine, and developer CLI — 100% MIT-licensed.">
 </head>
-<body class="kui-w-full kui-min-w-0 kui-flex kui-flex-col kui-min-h-screen kui-bg-bg kui-text-fg">
+<body class="w-full min-w-0 flex flex-col min-h-screen bg-bg text-fg">
 
   <!-- NAVBAR (Krewire UI) -->
   <Navbar BrandName="Krewire" BrandBadge="Open Source" BrandHref="{basePath}" showLangToggle=true gitHubURL="https://github.com/krewire">
-    <a href="#start" class="kui-text-sm kui-font-semibold kui-text-fg kui-px-3 kui-py-1.5 kui-rounded-md hover:kui-bg-subtle hover:kui-text-primary" data-i18n="nav.start">Start Here</a>
-    <a href="#privileges" class="kui-text-sm kui-font-semibold kui-text-fg kui-px-3 kui-py-1.5 kui-rounded-md hover:kui-bg-subtle hover:kui-text-primary" data-i18n="nav.privileges">Contribute</a>
-    <a href="#pathways" class="kui-text-sm kui-font-semibold kui-text-fg kui-px-3 kui-py-1.5 kui-rounded-md hover:kui-bg-subtle hover:kui-text-primary" data-i18n="nav.pathways">Repositories</a>
-    <a href="#standards" class="kui-text-sm kui-font-semibold kui-text-fg kui-px-3 kui-py-1.5 kui-rounded-md hover:kui-bg-subtle hover:kui-text-primary" data-i18n="nav.standards">Quality Gates</a>
-    <a href="#sponsorship" class="kui-text-sm kui-font-semibold kui-text-fg kui-px-3 kui-py-1.5 kui-rounded-md hover:kui-bg-subtle hover:kui-text-primary" data-i18n="nav.sponsorship">Support</a>
-    <a href="https://github.com/krewire/krewire.com/discussions" target="_blank" rel="noopener" class="kui-text-sm kui-font-semibold kui-text-fg kui-px-3 kui-py-1.5 kui-rounded-md hover:kui-bg-subtle hover:kui-text-primary" data-i18n="nav.discussions">Discussions ↗</a>
+    <a href="#start" class="text-sm font-semibold text-fg px-3 py-1.5 rounded-md hover:bg-subtle hover:text-primary" data-i18n="nav.start">Start Here</a>
+    <a href="#privileges" class="text-sm font-semibold text-fg px-3 py-1.5 rounded-md hover:bg-subtle hover:text-primary" data-i18n="nav.privileges">Contribute</a>
+    <a href="#pathways" class="text-sm font-semibold text-fg px-3 py-1.5 rounded-md hover:bg-subtle hover:text-primary" data-i18n="nav.pathways">Repositories</a>
+    <a href="#standards" class="text-sm font-semibold text-fg px-3 py-1.5 rounded-md hover:bg-subtle hover:text-primary" data-i18n="nav.standards">Quality Gates</a>
+    <a href="#sponsorship" class="text-sm font-semibold text-fg px-3 py-1.5 rounded-md hover:bg-subtle hover:text-primary" data-i18n="nav.sponsorship">Support</a>
+    <a href="https://github.com/krewire/krewire.com/discussions" target="_blank" rel="noopener" class="text-sm font-semibold text-fg px-3 py-1.5 rounded-md hover:bg-subtle hover:text-primary" data-i18n="nav.discussions">Discussions ↗</a>
     <div slot="mobile">
-      <div class="kui-flex kui-flex-col kui-gap-1">
-        <a href="#start" class="kui-text-sm kui-font-semibold kui-text-fg kui-px-3 kui-py-2 kui-rounded-md hover:kui-bg-subtle" data-i18n="nav.start">Start Here</a>
-        <a href="#privileges" class="kui-text-sm kui-font-semibold kui-text-fg kui-px-3 kui-py-2 kui-rounded-md hover:kui-bg-subtle" data-i18n="nav.privileges">Contribute</a>
-        <a href="#pathways" class="kui-text-sm kui-font-semibold kui-text-fg kui-px-3 kui-py-2 kui-rounded-md hover:kui-bg-subtle" data-i18n="nav.pathways">Repositories</a>
-        <a href="#standards" class="kui-text-sm kui-font-semibold kui-text-fg kui-px-3 kui-py-2 kui-rounded-md hover:kui-bg-subtle" data-i18n="nav.standards">Quality Gates</a>
-        <a href="#sponsorship" class="kui-text-sm kui-font-semibold kui-text-fg kui-px-3 kui-py-2 kui-rounded-md hover:kui-bg-subtle" data-i18n="nav.sponsorship">Support</a>
-        <a href="https://github.com/krewire/krewire.com/discussions" target="_blank" rel="noopener" class="kui-text-sm kui-font-semibold kui-text-fg kui-px-3 kui-py-2 kui-rounded-md hover:kui-bg-subtle" data-i18n="nav.discussions">Discussions ↗</a>
+      <div class="flex flex-col gap-1">
+        <a href="#start" class="text-sm font-semibold text-fg px-3 py-2 rounded-md hover:bg-subtle" data-i18n="nav.start">Start Here</a>
+        <a href="#privileges" class="text-sm font-semibold text-fg px-3 py-2 rounded-md hover:bg-subtle" data-i18n="nav.privileges">Contribute</a>
+        <a href="#pathways" class="text-sm font-semibold text-fg px-3 py-2 rounded-md hover:bg-subtle" data-i18n="nav.pathways">Repositories</a>
+        <a href="#standards" class="text-sm font-semibold text-fg px-3 py-2 rounded-md hover:bg-subtle" data-i18n="nav.standards">Quality Gates</a>
+        <a href="#sponsorship" class="text-sm font-semibold text-fg px-3 py-2 rounded-md hover:bg-subtle" data-i18n="nav.sponsorship">Support</a>
+        <a href="https://github.com/krewire/krewire.com/discussions" target="_blank" rel="noopener" class="text-sm font-semibold text-fg px-3 py-2 rounded-md hover:bg-subtle" data-i18n="nav.discussions">Discussions ↗</a>
       </div>
     </div>
   </Navbar>
 
   <!-- PAGE CONTENT -->
-  <main id="main" class="kui-w-full kui-min-w-0 kui-flex-1">{content}</main>
+  <main id="main" class="w-full min-w-0 flex-1">{content}</main>
 
   <!-- FOOTER (Krewire UI) -->
   <Footer>
-    <div class="kui-grid kui-grid-cols-1 sm:kui-grid-cols-2 lg:kui-grid-cols-4 kui-gap-8 kui-pb-8 kui-border-b kui-border-border-subtle">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-8 border-b border-border-subtle">
       <div>
-        <div class="kui-mb-2.5">
+        <div class="mb-2.5">
           <Brand name="Krewire" href="/" hide-badge=true />
         </div>
-        <p class="kui-text-sm kui-text-muted kui-leading-relaxed kui-m-0">The Open-Source Pure-Go Digital SDLC Ecosystem. MIT-licensed, secure, sustainable, and scalable.</p>
+        <p class="text-sm text-muted leading-relaxed m-0">The Open-Source Pure-Go Digital SDLC Ecosystem. MIT-licensed, secure, sustainable, and scalable.</p>
       </div>
-      <div class="kui-flex kui-flex-col kui-gap-2">
-        <strong class="kui-text-xs kui-font-bold kui-tracking-wider kui-uppercase kui-text-fg kui-mb-1">Open Source</strong>
-        <a href="https://github.com/krewire/krewire" target="_blank" rel="noopener" class="kui-text-sm kui-text-muted hover:kui-text-primary">Krewire Libs</a>
-        <a href="https://github.com/krewire/hub" target="_blank" rel="noopener" class="kui-text-sm kui-text-muted hover:kui-text-primary">Krewire Hub</a>
-        <a href="https://github.com/krewire/ui" target="_blank" rel="noopener" class="kui-text-sm kui-text-muted hover:kui-text-primary">Krewire UI</a>
-        <a href="https://github.com/krewire/agent" target="_blank" rel="noopener" class="kui-text-sm kui-text-muted hover:kui-text-primary">Krewire Agent</a>
-        <a href="https://github.com/krewire/krew" target="_blank" rel="noopener" class="kui-text-sm kui-text-muted hover:kui-text-primary">Krewire Krew</a>
+      <div class="flex flex-col gap-2">
+        <strong class="text-xs font-bold tracking-wider uppercase text-fg mb-1">Open Source</strong>
+        <a href="https://github.com/krewire/krewire" target="_blank" rel="noopener" class="text-sm text-muted hover:text-primary">Krewire Libs</a>
+        <a href="https://github.com/krewire/hub" target="_blank" rel="noopener" class="text-sm text-muted hover:text-primary">Krewire Hub</a>
+        <a href="https://github.com/krewire/ui" target="_blank" rel="noopener" class="text-sm text-muted hover:text-primary">Krewire UI</a>
+        <a href="https://github.com/krewire/agent" target="_blank" rel="noopener" class="text-sm text-muted hover:text-primary">Krewire Agent</a>
+        <a href="https://github.com/krewire/krew" target="_blank" rel="noopener" class="text-sm text-muted hover:text-primary">Krewire Krew</a>
       </div>
-      <div class="kui-flex kui-flex-col kui-gap-2">
-        <strong class="kui-text-xs kui-font-bold kui-tracking-wider kui-uppercase kui-text-fg kui-mb-1">Platform</strong>
-        <a href="https://dash.krewire.com" target="_blank" rel="noopener" class="kui-text-sm kui-text-muted hover:kui-text-primary">Krewire Dash</a>
-        <a href="https://cloud.krewire.com" target="_blank" rel="noopener" class="kui-text-sm kui-text-muted hover:kui-text-primary">Krewire Cloud</a>
-        <a href="https://auth.krewire.com" target="_blank" rel="noopener" class="kui-text-sm kui-text-muted hover:kui-text-primary">Krewire Auth</a>
+      <div class="flex flex-col gap-2">
+        <strong class="text-xs font-bold tracking-wider uppercase text-fg mb-1">Platform</strong>
+        <a href="https://dash.krewire.com" target="_blank" rel="noopener" class="text-sm text-muted hover:text-primary">Krewire Dash</a>
+        <a href="https://cloud.krewire.com" target="_blank" rel="noopener" class="text-sm text-muted hover:text-primary">Krewire Cloud</a>
+        <a href="https://auth.krewire.com" target="_blank" rel="noopener" class="text-sm text-muted hover:text-primary">Krewire Auth</a>
       </div>
-      <div class="kui-flex kui-flex-col kui-gap-2">
-        <strong class="kui-text-xs kui-font-bold kui-tracking-wider kui-uppercase kui-text-fg kui-mb-1">Resources</strong>
-        <a href="https://krewire.com/docs" target="_blank" rel="noopener" class="kui-text-sm kui-text-muted hover:kui-text-primary">Documentation</a>
-        <a href="https://krewire.com/mcp" target="_blank" rel="noopener" class="kui-text-sm kui-text-muted hover:kui-text-primary">Public MCP</a>
-        <a href="https://krewire.com/ui/playground" target="_blank" rel="noopener" class="kui-text-sm kui-text-muted hover:kui-text-primary">UI Playground</a>
-        <a href="https://github.com/krewire/krewire.com/discussions" target="_blank" rel="noopener" class="kui-text-sm kui-text-muted hover:kui-text-primary">Discussions</a>
+      <div class="flex flex-col gap-2">
+        <strong class="text-xs font-bold tracking-wider uppercase text-fg mb-1">Resources</strong>
+        <a href="https://krewire.com/docs" target="_blank" rel="noopener" class="text-sm text-muted hover:text-primary">Documentation</a>
+        <a href="https://krewire.com/mcp" target="_blank" rel="noopener" class="text-sm text-muted hover:text-primary">Public MCP</a>
+        <a href="https://krewire.com/ui/playground" target="_blank" rel="noopener" class="text-sm text-muted hover:text-primary">UI Playground</a>
+        <a href="https://github.com/krewire/krewire.com/discussions" target="_blank" rel="noopener" class="text-sm text-muted hover:text-primary">Discussions</a>
       </div>
     </div>
-    <div class="kui-pt-6 kui-flex kui-flex-wrap kui-items-center kui-justify-between kui-gap-3 kui-text-xs kui-text-muted">
+    <div class="pt-6 flex flex-wrap items-center justify-between gap-3 text-xs text-muted">
       <span>© 2026 Krewire Contributors · MIT Open Core</span>
       <span>Built 100% with Krewire &amp; Krewire UI</span>
     </div>
