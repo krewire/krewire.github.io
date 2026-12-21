@@ -7,11 +7,11 @@ import (
 
 	"github.com/krewire/krewire.github.io/site/app"
 	"pkg.krewire.com/go/app/testkit"
-	krewtest "pkg.krewire.com/go/devtools/krewtest"
+	test "pkg.krewire.com/go/testing"
 )
 
 func TestKrewireGitHubIoApp(t *testing.T) {
-	testkit.Describe(t, "krewire.github.io on Krewire Framework", func(s *krewtest.Suite) {
+	testkit.Describe(t, "krewire.github.io on Krewire Framework", func(s *test.Suite) {
 		s.It("serves the open-source portal, healthz, and framework metadata", func(t *testing.T) {
 			siteRoot := filepath.Clean(filepath.Join("..", ".."))
 			application, err := app.New(siteRoot)
