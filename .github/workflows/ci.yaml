@@ -36,10 +36,7 @@ jobs:
 
       - name: Install canonical Krew CLI
         run: |
-          git clone --depth 1 --branch main "https://github.com/krewire/krewire.git" "${RUNNER_TEMP}/krewire"
-          git clone --depth 1 --branch main "https://github.com/krewire/hub.git" "${RUNNER_TEMP}/hub"
-          git clone --depth 1 --branch main "https://github.com/krewire/ui.git" "${RUNNER_TEMP}/ui"
-          git clone --depth 1 --branch main "https://github.com/krewire/tui.git" "${RUNNER_TEMP}/tui"
+          git clone --depth 1 --branch main "https://github.com/krewire/go.git" "${RUNNER_TEMP}/go"
           git clone --depth 1 --branch main "https://github.com/krewire/agent.git" "${RUNNER_TEMP}/agent"
           git clone --depth 1 --branch main "https://github.com/krewire/krew.git" "${RUNNER_TEMP}/krew"
           export GOWORK="${RUNNER_TEMP}/krew/go.work"
