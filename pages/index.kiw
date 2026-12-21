@@ -110,19 +110,19 @@ layout: Landing
     </div>
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
       <a href="https://github.com/krewire/go" target="_blank" rel="noopener" class="card p-6 flex flex-col gap-2 no-underline">
-        <span class="text-xs font-mono font-bold text-primary">LAYER 1 · GO</span>
+        <span class="text-xs font-mono font-bold text-primary">LAYER 2 · GO</span>
         <h3 class="text-base font-bold text-fg m-0">krewire/go</h3>
         <p class="text-sm text-muted leading-relaxed m-0">Core libraries, ORM, web router, UI/TUI, and security.</p>
       </a>
       <a href="https://github.com/krewire/ts" target="_blank" rel="noopener" class="card p-6 flex flex-col gap-2 no-underline">
-        <span class="text-xs font-mono font-bold text-primary">LAYER 1 · TS</span>
+        <span class="text-xs font-mono font-bold text-primary">LAYER 2 · TS</span>
         <h3 class="text-base font-bold text-fg m-0">krewire/ts</h3>
         <p class="text-sm text-muted leading-relaxed m-0">Zero-dependency TypeScript runtime and browser behaviors.</p>
       </a>
       <a href="https://github.com/krewire/krewire" target="_blank" rel="noopener" class="card p-6 flex flex-col gap-2 no-underline">
-        <span class="text-xs font-mono font-bold text-primary">LAYER 2 · FRAMEWORK</span>
+        <span class="text-xs font-mono font-bold text-primary">LAYER 5 · DOCS</span>
         <h3 class="text-base font-bold text-fg m-0">krewire/krewire</h3>
-        <p class="text-sm text-muted leading-relaxed m-0">Composite application runtime and unified framework.</p>
+        <p class="text-sm text-muted leading-relaxed m-0">Official bilingual documentation site deployed at docs.krewire.com.</p>
       </a>
       <a href="https://github.com/krewire/krew" target="_blank" rel="noopener" class="card p-6 flex flex-col gap-2 no-underline">
         <span class="text-xs font-mono font-bold text-primary">LAYER 3 · CLI</span>
