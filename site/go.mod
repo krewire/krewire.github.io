@@ -15,9 +15,8 @@ replace (
 	pkg.krewire.com/go/core/errors => ../../go/core/errors
 	pkg.krewire.com/go/core/log => ../../go/core/log
 	pkg.krewire.com/go/security/http => ../../go/security/http
-	pkg.krewire.com/go/tui/core => ../../go/tui/core
-	pkg.krewire.com/go/tui/term => ../../go/tui/term
-	pkg.krewire.com/go/ui/node => ../../go/ui/node
+	pkg.krewire.com/go/tui => ../../go/tui
+	pkg.krewire.com/go/ui => ../../go/ui
 	pkg.krewire.com/go/web/router => ../../go/web/router
 	pkg.krewire.com/go/web/server => ../../go/web/server
 )
