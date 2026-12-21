@@ -9,7 +9,7 @@ layout: Landing
      ===================================================================== -->
 <section id="overview" class="kui-relative kui-overflow-hidden kui-w-full kui-bg-bg section-py-lg kui-border-b kui-border-border-subtle">
   <div aria-hidden="true" class="kui-pointer-events-none kui-absolute kui-inset-0" style="background:radial-gradient(ellipse 65% 50% at 15% 0%, color-mix(in srgb, var(--primary) 8%, transparent), transparent 70%), radial-gradient(ellipse 55% 45% at 85% 15%, color-mix(in srgb, var(--secondary) 7%, transparent), transparent 70%);"></div>
-  <div class="container-site kui-relative">
+  <div class="container kui-relative">
     <div class="kui-flex kui-flex-col lg:kui-grid lg:kui-grid-cols-2 lg:kui-items-center kui-gap-10 lg:kui-gap-16">
 
       <!-- Copy -->
@@ -76,7 +76,7 @@ layout: Landing
      COMMUNITY TRUST BAR
      ===================================================================== -->
 <section id="trust" class="kui-w-full kui-bg-subtle kui-py-7 kui-border-b kui-border-border-subtle">
-  <div class="container-site">
+  <div class="container">
     <div class="kui-flex kui-flex-wrap kui-items-center kui-justify-between kui-gap-y-3 kui-gap-x-4" data-kui-reveal="fade-in">
       <Badge Variant="primary" Class="kui-shrink-0"><span data-i18n="trust.label">Community &amp; Stewardship Baseline</span></Badge>
       <div class="kui-flex kui-flex-wrap kui-items-center kui-text-xs sm:kui-text-sm kui-font-semibold kui-text-muted kui-gap-y-2 kui-gap-x-4">
@@ -96,7 +96,7 @@ layout: Landing
      START HERE (4-STEP JOURNEY)
      ===================================================================== -->
 <section id="start" class="kui-w-full kui-bg-bg section-py kui-border-b kui-border-border-subtle">
-  <div class="container-site">
+  <div class="container">
     <div class="kui-max-w-3xl kui-mx-auto kui-text-center kui-mb-12 sm:kui-mb-14" data-kui-reveal="fade-up">
       <Badge Variant="primary" Class="kui-mb-4"><span data-i18n="start.badge">Start Here</span></Badge>
       <h2 class="kui-text-3xl sm:kui-text-4xl kui-font-extrabold kui-tracking-tight kui-mb-4 kui-text-fg" data-i18n="start.title">From Discovery to Your First Contribution</h2>
@@ -128,7 +128,7 @@ layout: Landing
      WHY CONTRIBUTE + INTERACTIVE PATHWAY SELECTOR (KrewireJS)
      ===================================================================== -->
 <section id="privileges" class="kui-w-full kui-bg-subtle section-py kui-border-b kui-border-border-subtle">
-  <div class="container-site">
+  <div class="container">
     <div class="kui-max-w-3xl kui-mx-auto kui-text-center kui-mb-12 sm:kui-mb-14" data-kui-reveal="fade-up">
       <Badge Variant="primary" Class="kui-mb-4"><span data-i18n="privileges.badge">Why Contribute</span></Badge>
       <h2 class="kui-text-3xl sm:kui-text-4xl kui-font-extrabold kui-tracking-tight kui-mb-4 kui-text-fg" data-i18n="privileges.title">Why Build in the Open with Krewire</h2>
@@ -202,7 +202,7 @@ layout: Landing
      PUBLIC REPOSITORIES MATRIX
      ===================================================================== -->
 <section id="pathways" class="kui-w-full kui-bg-bg section-py kui-border-b kui-border-border-subtle">
-  <div class="container-site">
+  <div class="container">
     <div class="kui-max-w-3xl kui-mx-auto kui-text-center kui-mb-12 sm:kui-mb-14" data-kui-reveal="fade-up">
       <Badge Variant="primary" Class="kui-mb-4"><span data-i18n="pathways.badge">Open Source Repositories</span></Badge>
       <h2 class="kui-text-3xl sm:kui-text-4xl kui-font-extrabold kui-tracking-tight kui-mb-4 kui-text-fg" data-i18n="pathways.title">Public Repositories &amp; Ownership</h2>
@@ -271,7 +271,7 @@ layout: Landing
      QUALITY GATES & STANDARDS
      ===================================================================== -->
 <section id="standards" class="kui-w-full kui-bg-subtle section-py kui-border-b kui-border-border-subtle">
-  <div class="container-site">
+  <div class="container">
     <div class="kui-max-w-3xl kui-mx-auto kui-text-center kui-mb-12" data-kui-reveal="fade-up">
       <Badge Variant="primary" Class="kui-mb-4"><span data-i18n="standards.badge">Quality Gates</span></Badge>
       <h2 class="kui-text-3xl sm:kui-text-4xl kui-font-extrabold kui-tracking-tight kui-mb-4 kui-text-fg" data-i18n="standards.title">Four Mandatory Verification Gates</h2>
@@ -303,7 +303,7 @@ layout: Landing
      SUPPORT & TRANSPARENT SPONSORSHIP
      ===================================================================== -->
 <section id="sponsorship" class="kui-w-full kui-bg-bg section-py kui-border-b kui-border-border-subtle">
-  <div class="container-site">
+  <div class="container">
     <div class="kui-max-w-3xl kui-mx-auto kui-text-center kui-mb-12" data-kui-reveal="fade-up">
       <Badge Variant="primary" Class="kui-mb-4"><span data-i18n="sponsorship.badge">Support Krewire</span></Badge>
       <h2 class="kui-text-3xl sm:kui-text-4xl kui-font-extrabold kui-tracking-tight kui-mb-4 kui-text-fg" data-i18n="sponsorship.title">Sustainable Open Source, Zero Paywalls</h2>
@@ -331,7 +331,7 @@ layout: Landing
      FINAL CTA
      ===================================================================== -->
 <section class="kui-w-full kui-bg-subtle section-py">
-  <div class="container-site kui-text-center kui-max-w-2xl kui-mx-auto" data-kui-reveal="fade-up">
+  <div class="container kui-text-center kui-max-w-2xl kui-mx-auto" data-kui-reveal="fade-up">
     <h2 class="kui-text-3xl sm:kui-text-4xl kui-font-extrabold kui-tracking-tight kui-mb-4 kui-text-fg">Ready to Build with Krewire?</h2>
     <p class="kui-text-base kui-text-muted kui-mb-8">Fork a repository, run the quality gates, and ship polyglot software built to last.</p>
     <div class="kui-flex kui-flex-wrap kui-items-center kui-justify-center kui-gap-4">
