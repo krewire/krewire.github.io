@@ -6,7 +6,7 @@ import (
 	"testing"
 
 	"github.com/krewire/krewire.github.io/site/app"
-	"github.com/krewire/krewire/testkit"
+	"pkg.krewire.com/go/app/testkit"
 	krewtest "pkg.krewire.com/go/devtools/krewtest"
 )
 

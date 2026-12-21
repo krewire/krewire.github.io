@@ -5,7 +5,7 @@ import (
 	"net/http"
 	"os"
 
-	"github.com/krewire/krewire"
+	"pkg.krewire.com/go/app"
 	"pkg.krewire.com/go/web/router"
 )
 
@@ -40,7 +40,7 @@ func New(siteRoot string) (*krewire.Application, error) {
 			w.Header().Set("Content-Type", "application/json; charset=utf-8")
 			_ = json.NewEncoder(w).Encode(map[string]any{
 				"site":      "krewire.github.io",
-				"framework": "github.com/krewire/krewire",
+				"runtime": "pkg.krewire.com/go/app",
 				"pillars":   []string{"Libraries", "TUI", "UI", "Test"},
 				"languages": []string{"go", "ts", "rs", "php", "py"},
 				"lockIn":    false,

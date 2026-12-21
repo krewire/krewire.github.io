@@ -9,7 +9,7 @@ import (
 	"path/filepath"
 	"syscall"
 
-	"github.com/krewire/krewire"
+	"pkg.krewire.com/go/app"
 	"github.com/krewire/krewire.github.io/site/app"
 )
 

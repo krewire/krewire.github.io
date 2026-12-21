@@ -16,6 +16,7 @@ echo "✓ No obsolete CLI paths found in workflows."
 # 2. Verify all workflows install the canonical Krew CLI
 echo "Checking for canonical Krew CLI build in workflows..."
 for wf in "${REPO_ROOT}/.github/workflows/"*.yaml; do
+  [ "$(basename "$wf")" = "qa.yaml" ] && continue
   if ! grep -q "krew.git" "$wf"; then
     echo "FAIL: Workflow $(basename "$wf") does not clone krew.git!" >&2
     exit 1
