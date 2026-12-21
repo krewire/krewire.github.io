@@ -5,18 +5,15 @@ go 1.27.3
 require (
 	github.com/krewire/krewire v0.1.0
 	github.com/krewire/test v0.1.0
-	pkg.krewire.com/go/web/router v0.1.0
+	pkg.krewire.com/go/web v0.1.0
 )
 
 replace (
 	github.com/krewire/krewire => ../../krewire
 	github.com/krewire/test => ../../test
-	pkg.krewire.com/go/core/env => ../../go/core/env
-	pkg.krewire.com/go/core/errors => ../../go/core/errors
-	pkg.krewire.com/go/core/log => ../../go/core/log
-	pkg.krewire.com/go/security/http => ../../go/security/http
+	pkg.krewire.com/go/core => ../../go/core
+	pkg.krewire.com/go/security => ../../go/security
 	pkg.krewire.com/go/tui => ../../go/tui
 	pkg.krewire.com/go/ui => ../../go/ui
-	pkg.krewire.com/go/web/router => ../../go/web/router
-	pkg.krewire.com/go/web/server => ../../go/web/server
+	pkg.krewire.com/go/web => ../../go/web
 )
