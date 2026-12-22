@@ -1,6 +1,6 @@
 # Safe & Transparent AI-Assisted Contribution Policy
 
-> **Parent Initiative**: [AI-Native Engineering Ecosystem Initiative (internal#8)](https://github.com/krewire/internal/issues/8)  
+> **Parent Initiative**: AI-Native Engineering Ecosystem Initiative (formerly `krewire/internal#8`; that repository is no longer available)  
 > **Status**: Approved & Published  
 > **Audience**: Community Contributors, Autonomous AI Agents, and Ecosystem Maintainers  
 
@@ -88,7 +88,7 @@ Every AI-assisted contribution is subject to the identical, uncompromising quali
    CGO_ENABLED=0 go build ./... # Must compile cleanly without CGO
    ```
 4. **Gate 4: Layering & Dependency Invariants**:
-   - Code must respect the strict downward-only 7-layer polyglot pyramid architecture ([ADR-001](https://github.com/krewire/internal/blob/main/docs/adr/ADR-001-ecosystem-architecture-and-pyramid-layering.md)). No peer coupling or upward imports.
+   - Code must respect the strict downward-only 7-layer polyglot pyramid architecture (ADR-001, a record of the former `krewire/internal` repository, which is no longer available). No peer coupling or upward imports.
 
 ---
 
