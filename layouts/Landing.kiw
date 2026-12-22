@@ -67,7 +67,6 @@
         <a href="https://github.com/krewire/krewire" target="_blank" rel="noopener" class="text-sm text-muted hover:text-primary">Krewire Libs</a>
         <a href="https://github.com/krewire/hub" target="_blank" rel="noopener" class="text-sm text-muted hover:text-primary">Krewire Hub</a>
         <a href="https://github.com/krewire/ui" target="_blank" rel="noopener" class="text-sm text-muted hover:text-primary">Krewire UI</a>
-        <a href="https://github.com/krewire/agent" target="_blank" rel="noopener" class="text-sm text-muted hover:text-primary">Krewire Agent</a>
         <a href="https://github.com/krewire/krew" target="_blank" rel="noopener" class="text-sm text-muted hover:text-primary">Krewire Krew</a>
       </div>
       <div class="flex flex-col gap-2">
