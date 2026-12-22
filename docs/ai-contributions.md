@@ -88,7 +88,7 @@ Every AI-assisted contribution is subject to the identical, uncompromising quali
    CGO_ENABLED=0 go build ./... # Must compile cleanly without CGO
    ```
 4. **Gate 4: Layering & Dependency Invariants**:
-   - Code must respect the strict downward-only 7-layer polyglot pyramid architecture (ADR-001, a record of the former `krewire/internal` repository, which is no longer available). No peer coupling or upward imports.
+   - Code must respect the layering rules of the Krewire architecture contract (`devtools/conformance/architecture.json` in `krewire/go`; see the [Dependency Policy](https://github.com/krewire/go/blob/main/docs/foundation/dependency-policy.md)): no upward imports, no cycles, and no coupling between product peers.
 
 ---
 
