@@ -13,3 +13,7 @@ Global rules, 7-layer pyramid, and Git/quality invariants live in root `../AGENT
 - Active specs are tracked as GitHub Issues under `krewire/krewire.github.io` with label `spec`.
 - Always verify changes via `krew build`.
 - All stored artifacts strictly in English.
+
+## Closing Replies
+
+- End every task reply with a concise, actionable **Next Steps** recommendation (1–3 concrete follow-ups relevant to the completed work).
