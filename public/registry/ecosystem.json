@@ -39,7 +39,7 @@
     },
     {
       "name": "Krewire Testing",
-      "repo": "https://github.com/krewire/test",
+      "repo": "https://github.com/krewire/go/tree/main/testing",
       "license": "MIT"
     },
     {
@@ -49,12 +49,12 @@
     },
     {
       "name": "Krewire UI",
-      "repo": "https://github.com/krewire/ui",
+      "repo": "https://github.com/krewire/go/tree/main/ui",
       "license": "MIT"
     },
     {
       "name": "Krewire TUI",
-      "repo": "https://github.com/krewire/tui",
+      "repo": "https://github.com/krewire/go/tree/main/tui",
       "license": "MIT"
     }
   ]
