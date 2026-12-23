@@ -1,10 +1,9 @@
 package app
 
 import (
-	"encoding/json"
-	"net/http"
 	"os"
 
+	"github.com/krewire/krewire.github.io/site/routes"
 	"pkg.krewire.com/go/app"
 	"pkg.krewire.com/go/web/router"
 )
@@ -35,17 +34,9 @@ func New(siteRoot string) (*krewire.Application, error) {
 		HealthPath:  "/healthz",
 	})
 
-	application.Route(func(r *router.Router) {
-		r.Get("/api/framework", func(w http.ResponseWriter, _ *http.Request, _ router.Params) {
-			w.Header().Set("Content-Type", "application/json; charset=utf-8")
-			_ = json.NewEncoder(w).Encode(map[string]any{
-				"site":      "krewire.github.io",
-				"runtime":   "pkg.krewire.com/go/app",
-				"pillars":   []string{"Libraries", "TUI", "UI", "Test"},
-				"languages": []string{"go", "ts", "rs", "php", "py"},
-				"lockIn":    false,
-			})
-		})
+	application.Use(krewire.AppProvider{
+		ProviderName: "site-routes",
+		Routes:       []func(r *router.Router){routes.RegisterAPI},
 	})
 
 	if _, err := application.MountSite(siteRoot); err != nil {
