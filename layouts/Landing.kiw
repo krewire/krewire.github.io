@@ -60,7 +60,7 @@
         <div class="mb-2.5">
           <Brand name="Krewire" href="/" hide-badge=true />
         </div>
-        <p class="text-sm text-muted leading-relaxed m-0">The Open-Source Pure-Go Digital SDLC Ecosystem. MIT-licensed, secure, sustainable, and scalable.</p>
+        <p class="text-sm text-muted leading-relaxed m-0">The Open-Source Go-First Digital SDLC Ecosystem. MIT-licensed, secure, sustainable, and scalable.</p>
       </div>
       <div class="flex flex-col gap-2">
         <strong class="text-xs font-bold tracking-wider uppercase text-fg mb-1">Open Source</strong>

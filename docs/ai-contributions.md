@@ -83,7 +83,7 @@ Every AI-assisted contribution is subject to the identical, uncompromising quali
    go test -v ./...  # All unit and integration tests must pass
    krew compat       # Cross-module compatibility check must return OK
    ```
-3. **Gate 3: Pure-Go Compilation**:
+3. **Gate 3: Go-First Compilation**:
    ```bash
    CGO_ENABLED=0 go build ./... # Must compile cleanly without CGO
    ```
