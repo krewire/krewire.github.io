@@ -502,7 +502,7 @@ def generate_route_manifest(extractor: HTMLExtractor, en_dict: Dict[str, str], i
     for root, _, files in os.walk(BUILD_DIR):
         for f in files:
             rel = os.path.relpath(os.path.join(root, f), BUILD_DIR)
-            if rel in ["index.html", "404.html", "route_manifest.json", ".kiw-build-manifest"]:
+            if rel in ["index.html", "404.html", "route_manifest.json", ".krw-build-manifest"]:
                 continue
             p = os.path.join(root, f)
             with open(p, "rb") as fp:
