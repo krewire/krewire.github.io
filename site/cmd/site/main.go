@@ -31,7 +31,7 @@ func main() {
 		}
 		application, err := app.New(absRoot)
 		if err == nil {
-			application.Banner(os.Stdout, "Built open-source portal via Krewire Framework")
+			application.Banner(os.Stdout, "Built open-source portal via pkg.krewire.com/go/app")
 		}
 		log.Printf("krewire.github.io: built %d files into %s", len(written), outDir)
 		return
@@ -41,7 +41,7 @@ func main() {
 	if err != nil {
 		log.Fatalf("init krewire.github.io: %v", err)
 	}
-	application.Banner(os.Stdout, "Serving krewire.github.io on Krewire Framework (Libraries + TUI + UI + Test)")
+	application.Banner(os.Stdout, "Serving krewire.github.io on pkg.krewire.com/go/app (Libraries + TUI + UI + Test)")
 
 	ctx, stop := signal.NotifyContext(context.Background(), syscall.SIGINT, syscall.SIGTERM)
 	defer stop()

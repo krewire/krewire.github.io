@@ -5,13 +5,13 @@ Official open-source community launchpad and ecosystem registry for **Krewire** 
 ## Polyglot Ecosystem Showcase
 
 - **Krewire Libraries**: [krewire/go](https://github.com/krewire/go) (`pkg.krewire.com/go/*`), [krewire/ts](https://github.com/krewire/ts) (`@krewire/*`), [krewire/rs](https://github.com/krewire/rs), [krewire/php](https://github.com/krewire/php), [krewire/py](https://github.com/krewire/py)
-- **Krewire Framework**: [krewire/krewire](https://github.com/krewire/krewire)
+- **Krewire Docs & Registry**: [krewire/krewire](https://github.com/krewire/krewire)
 - **Krewire Testing**: [`testing` in krewire/go](https://github.com/krewire/go/tree/main/testing), [`test` in krewire/ts](https://github.com/krewire/ts/tree/main/test)
 - **Krewire Krew**: [krewire/krew](https://github.com/krewire/krew)
 - **Krewire UI**: [`ui` in krewire/go](https://github.com/krewire/go/tree/main/ui), [`ui` in krewire/ts](https://github.com/krewire/ts/tree/main/ui)
 - **Krewire TUI**: [`tui` in krewire/go](https://github.com/krewire/go/tree/main/tui), [`tui` in krewire/ts](https://github.com/krewire/ts/tree/main/tui)
 
-## Build & Verify (100% Krewire Framework)
+## Build & Verify (`pkg.krewire.com/go/app`)
 
 ```bash
 cd site && gofmt -l . && go vet ./... && CGO_ENABLED=0 go build ./... && go test -v ./... && go run ./cmd/site --root .. --build

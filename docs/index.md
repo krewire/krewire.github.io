@@ -8,7 +8,7 @@ The portal is published at **https://open.krewire.com/** (GitHub Pages hosting v
 
 ## Repository Overview
 
-- **Framework**: Krewire Framework (`site/cmd/site`, `site/go.mod`, `site/go.work`).
+- **App Runtime**: `pkg.krewire.com/go/app` (`site/cmd/site`, `site/go.mod`, `site/go.work`).
 - **Build Engine**: `krew build` (powered by `pkg.krewire.com/go/ui/kiw` and `krewire` Framework).
 - **Target Platform**: GitHub Pages (`gh-pages` branch) and containerized static serving.
 
@@ -18,7 +18,7 @@ The portal is published at **https://open.krewire.com/** (GitHub Pages hosting v
 
 ```
 krewire.github.io/
-├── site/                  # Krewire Framework runtime & entrypoint (site/cmd/site, go.mod, go.work)
+├── site/                  # Krewire App runtime & entrypoint (site/cmd/site, go.mod, go.work)
 ├── pages/                 # File-based routes (index.kiw → /)
 ├── layouts/               # Page layouts (Base.kiw shell, Landing.kiw, Redirect.kiw)
 ├── lang/                  # Bilingual localization dictionaries

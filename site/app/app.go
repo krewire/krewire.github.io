@@ -9,7 +9,7 @@ import (
 	"pkg.krewire.com/go/web/router"
 )
 
-// New constructs the krewire.github.io community portal powered 100% by Krewire Framework.
+// New constructs the krewire.github.io community portal powered 100% by pkg.krewire.com/go/app.
 func New(siteRoot string) (*krewire.Application, error) {
 	if siteRoot == "" {
 		wd, err := os.Getwd()
