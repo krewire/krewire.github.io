@@ -1,7 +1,7 @@
 {
   "eyebrow": "POLYGLOT OPEN-SOURCE · GO-FIRST · MIT LICENSE",
   "title_html": "Go-First Polyglot SDLC.<br>Modular Libraries to Production.",
-  "lead": "Krewire is an open-source polyglot ecosystem anchored in Go (pkg.krewire.com/go) with modular libraries for TypeScript, Rust, PHP, and Python—paired with Krewire Framework, Krewire Testing, Krew CLI, UI, and TUI.",
+  "lead": "Krewire is an open-source polyglot ecosystem anchored in Go (pkg.krewire.com/go) with modular libraries for TypeScript, Rust, PHP, and Python—paired with Krewire App, Krewire Testing, Krew CLI, UI, and TUI.",
   "cta_contribute": "Explore Repositories",
   "cta_sponsor": "Support Krewire",
   "meta": "100% Open Source Core (MIT) · pkg.krewire.com/go Registry · Zero Runtime Bloat · AI-Native Engineering",

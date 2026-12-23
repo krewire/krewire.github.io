@@ -1,7 +1,7 @@
 {
   "eyebrow": "SUMBER TERBUKA POLIGLOT · GO-FIRST · LISENSI MIT",
   "title_html": "Ekosistem SDLC Poliglot Berbasis Go.<br>Dari Pustaka Modular ke Produksi.",
-  "lead": "Krewire adalah ekosistem sumber terbuka poliglot berfondasi Go (pkg.krewire.com/go) dengan pustaka modular untuk TypeScript, Rust, PHP, dan Python—bersama Krewire Framework, Krewire Testing, Krew CLI, UI, dan TUI.",
+  "lead": "Krewire adalah ekosistem sumber terbuka poliglot berfondasi Go (pkg.krewire.com/go) dengan pustaka modular untuk TypeScript, Rust, PHP, dan Python—bersama Krewire App, Krewire Testing, Krew CLI, UI, dan TUI.",
   "cta_contribute": "Jelajahi Repositori",
   "cta_sponsor": "Dukung Krewire",
   "meta": "100% Inti Sumber Terbuka (MIT) · Registry pkg.krewire.com/go · Tanpa Bloat · AI-Native Engineering",
