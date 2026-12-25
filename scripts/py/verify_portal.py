@@ -26,8 +26,8 @@ REPO_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__fi
 BUILD_DIR = os.path.join(REPO_ROOT, ".krewire", "build")
 LANG_DIR = os.path.join(REPO_ROOT, "lang")
 PUBLIC_DIR = os.path.join(REPO_ROOT, "public")
-PAGES_DIR = os.path.join(REPO_ROOT, "pages")
-LAYOUTS_DIR = os.path.join(REPO_ROOT, "layouts")
+PAGES_DIR = os.path.join(REPO_ROOT, "views", "pages")
+LAYOUTS_DIR = os.path.join(REPO_ROOT, "views", "layouts")
 
 FAILED_CHECKS: List[str] = []
 PASSED_CHECKS: List[str] = []
