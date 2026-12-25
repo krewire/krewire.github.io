@@ -4,12 +4,12 @@ import (
 	"os"
 
 	"github.com/krewire/krewire.github.io/site/routes"
-	"pkg.krewire.com/go/app"
+	kapp "pkg.krewire.com/go/app"
 	"pkg.krewire.com/go/web/router"
 )
 
 // New constructs the krewire.github.io community portal powered 100% by pkg.krewire.com/go/app.
-func New(siteRoot string) (*krewire.Application, error) {
+func New(siteRoot string) (*kapp.Application, error) {
 	if siteRoot == "" {
 		wd, err := os.Getwd()
 		if err != nil {
@@ -27,7 +27,7 @@ func New(siteRoot string) (*krewire.Application, error) {
 		addr = ":8080"
 	}
 
-	application := krewire.New(krewire.Config{
+	application := kapp.New(kapp.Config{
 		Name:        "krewire.github.io",
 		Environment: env,
 		Addr:        addr,
