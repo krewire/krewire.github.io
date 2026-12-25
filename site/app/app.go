@@ -34,7 +34,7 @@ func New(siteRoot string) (*kapp.Application, error) {
 		HealthPath:  "/healthz",
 	})
 
-	application.Use(krewire.AppProvider{
+	application.Use(kapp.AppProvider{
 		ProviderName: "site-routes",
 		Routes:       []func(r *router.Router){routes.RegisterAPI},
 	})
