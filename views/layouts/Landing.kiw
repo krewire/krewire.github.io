@@ -77,7 +77,7 @@
         </div>
         <div class="flex flex-col gap-2">
           <strong class="text-xs font-bold tracking-wider uppercase text-fg mb-1">Resources</strong>
-          <a href="https://krewire.com/docs" target="_blank" rel="noopener" class="text-sm text-muted hover:text-primary">Documentation</a>
+          <a href="https://docs.krewire.com" target="_blank" rel="noopener" class="text-sm text-muted hover:text-primary">Documentation</a>
           <a href="https://krewire.com/mcp" target="_blank" rel="noopener" class="text-sm text-muted hover:text-primary">Public MCP</a>
           <a href="https://krewire.com/ui/playground" target="_blank" rel="noopener" class="text-sm text-muted hover:text-primary">UI Playground</a>
           <a href="https://github.com/krewire/krewire.com/discussions" target="_blank" rel="noopener" class="text-sm text-muted hover:text-primary">Discussions</a>

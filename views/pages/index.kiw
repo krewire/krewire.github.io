@@ -21,7 +21,7 @@ layout: Landing
       </div>
       <div class="flex flex-wrap items-center gap-3 pt-1">
         <Button Variant="primary" Size="lg" Href="https://github.com/krewire">Browse GitHub</Button>
-        <Button Variant="secondary" Size="lg" Href="https://krewire.com/docs">Documentation</Button>
+        <Button Variant="secondary" Size="lg" Href="https://docs.krewire.com">Documentation</Button>
       </div>
     </div>
 
@@ -140,7 +140,7 @@ layout: Landing
     <p class="text-sm md:text-base text-muted mb-8">Read the docs, pick an issue, and ship clean Go-First software.</p>
     <div class="flex flex-wrap items-center justify-center gap-3">
       <Button Variant="primary" Size="lg" Href="https://github.com/krewire">Browse GitHub</Button>
-      <Button Variant="secondary" Size="lg" Href="https://krewire.com/docs">Documentation</Button>
+      <Button Variant="secondary" Size="lg" Href="https://docs.krewire.com">Documentation</Button>
     </div>
   </div>
 </section>
