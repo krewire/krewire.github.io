@@ -1,8 +1,8 @@
 services:
   app:
     build:
-      context: .
-      dockerfile: Dockerfile
+      context: ..
+      dockerfile: krewire.github.io/Dockerfile
     image: krewire-open:latest
     container_name: krewire-open
     restart: unless-stopped
