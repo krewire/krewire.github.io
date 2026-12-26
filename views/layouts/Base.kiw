@@ -1,24 +1,24 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light dark">
-  <link rel="icon" href="{basePath}favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="{basePath}favicon.ico" type="image/x-icon">
-  <link rel="icon" href="{basePath}favicon-32x32.png" sizes="32x32" type="image/png">
-  <link rel="icon" href="{basePath}favicon-16x16.png" sizes="16x16" type="image/png">
-  <link rel="apple-touch-icon" sizes="180x180" href="{basePath}apple-touch-icon.png">
-  <link rel="manifest" href="{basePath}site.webmanifest">
-  <meta name="theme-color" content="#0B1F3B">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <link rel="icon" href="{basePath}favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="{basePath}favicon.ico" type="image/x-icon">
+    <link rel="icon" href="{basePath}favicon-32x32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="{basePath}favicon-16x16.png" sizes="16x16" type="image/png">
+    <link rel="apple-touch-icon" sizes="180x180" href="{basePath}apple-touch-icon.png">
+    <link rel="manifest" href="{basePath}site.webmanifest">
+    <meta name="theme-color" content="#0B1F3B">
 
-</head>
-<body>
-  <Navbar showSidebarToggle {version} />
-  <div class="site-layout" id="site-layout">
-    <Sidebar Title="Navigate" />
-    <main class="site-main">{content}</main>
-  </div>
-  <Footer variant="simple" {version} />
-</body>
+  </head>
+  <body>
+    <Navbar showSidebarToggle {version} />
+    <div class="site-layout" id="site-layout">
+      <Sidebar Title="Navigate" />
+      <main class="site-main">{content}</main>
+    </div>
+    <Footer variant="simple" {version} />
+  </body>
 </html>
