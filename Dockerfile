@@ -7,8 +7,8 @@ COPY ui/ ./ui/
 COPY krew/ ./krew/
 COPY krewire.github.io/ ./krewire.github.io/
 
-RUN cd /workspace/krew && GOWORK=off CGO_ENABLED=0 go build -trimpath -ldflags="-s -w -buildid=" -o /bin/krew ./cmd/krew
-RUN cd /workspace/krewire.github.io && /bin/krew build --env production
+RUN --mount=type=cache,target=/go/pkg/mod --mount=type=cache,target=/root/.cache/go-build cd /workspace/krew && GOWORK=off CGO_ENABLED=0 go build -trimpath -ldflags="-s -w -buildid=" -o /bin/krew ./cmd/krew
+RUN --mount=type=cache,target=/go/pkg/mod --mount=type=cache,target=/root/.cache/go-build cd /workspace/krewire.github.io && /bin/krew build --env production
 
 # ── Stage 2: Serve static site ───────────────────────────────────────────────
 FROM nginx:alpine@sha256:df221db836e1754089190208cee7eeda94f233197056426eda74a43ab1abeac2
