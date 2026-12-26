@@ -55,27 +55,33 @@ layout: Landing
       <p class="text-sm md:text-base text-muted m-0">Clear conventions and automated quality gates make every pull request fast to review.</p>
     </div>
     <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
-      <div class="card p-6 md:p-8 flex flex-col gap-3">
-        <div class="w-10 h-10 rounded-lg inline-flex items-center justify-center text-primary" style="background:rgba(57,211,83,0.12);">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+      <Card Class="p-6 md:p-8">
+        <div class="flex flex-col gap-3">
+          <div class="w-10 h-10 rounded-lg inline-flex items-center justify-center text-primary" style="background:rgba(57,211,83,0.12);">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3 class="text-lg font-bold text-fg m-0">Modular Architecture</h3>
+          <p class="text-sm text-muted leading-relaxed m-0">Work inside focused packages without touching unrelated services or dragging in giant dependency trees.</p>
         </div>
-        <h3 class="text-lg font-bold text-fg m-0">Modular Architecture</h3>
-        <p class="text-sm text-muted leading-relaxed m-0">Work inside focused packages without touching unrelated services or dragging in giant dependency trees.</p>
-      </div>
-      <div class="card p-6 md:p-8 flex flex-col gap-3">
-        <div class="w-10 h-10 rounded-lg inline-flex items-center justify-center text-primary" style="background:rgba(57,211,83,0.12);">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+      </Card>
+      <Card Class="p-6 md:p-8">
+        <div class="flex flex-col gap-3">
+          <div class="w-10 h-10 rounded-lg inline-flex items-center justify-center text-primary" style="background:rgba(57,211,83,0.12);">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <h3 class="text-lg font-bold text-fg m-0">Strict Quality Gates</h3>
+          <p class="text-sm text-muted leading-relaxed m-0">Every contribution passes formatting, vet, unit tests, and Go-first static build verification.</p>
         </div>
-        <h3 class="text-lg font-bold text-fg m-0">Strict Quality Gates</h3>
-        <p class="text-sm text-muted leading-relaxed m-0">Every contribution passes formatting, vet, unit tests, and Go-first static build verification.</p>
-      </div>
-      <div class="card p-6 md:p-8 flex flex-col gap-3">
-        <div class="w-10 h-10 rounded-lg inline-flex items-center justify-center text-primary" style="background:rgba(57,211,83,0.12);">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      </Card>
+      <Card Class="p-6 md:p-8">
+        <div class="flex flex-col gap-3">
+          <div class="w-10 h-10 rounded-lg inline-flex items-center justify-center text-primary" style="background:rgba(57,211,83,0.12);">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3 class="text-lg font-bold text-fg m-0">Long-Term Stewardship</h3>
+          <p class="text-sm text-muted leading-relaxed m-0">Engineered for stability, clear documentation, and predictable releases over years.</p>
         </div>
-        <h3 class="text-lg font-bold text-fg m-0">Long-Term Stewardship</h3>
-        <p class="text-sm text-muted leading-relaxed m-0">Engineered for stability, clear documentation, and predictable releases over years.</p>
-      </div>
+      </Card>
     </div>
   </div>
 </section>
@@ -109,26 +115,34 @@ layout: Landing
       <h2 class="text-2xl md:text-3xl font-extrabold tracking-tight text-fg mb-3">Start With the Foundations</h2>
     </div>
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-      <a href="https://github.com/krewire/go" target="_blank" rel="noopener" class="card p-6 flex flex-col gap-2 no-underline">
-        <span class="text-xs font-mono font-bold text-primary">LAYER 2 · GO</span>
-        <h3 class="text-base font-bold text-fg m-0">krewire/go</h3>
-        <p class="text-sm text-muted leading-relaxed m-0">Core libraries, ORM, web router, UI/TUI, and security.</p>
-      </a>
-      <a href="https://github.com/krewire/ts" target="_blank" rel="noopener" class="card p-6 flex flex-col gap-2 no-underline">
-        <span class="text-xs font-mono font-bold text-primary">LAYER 2 · TS</span>
-        <h3 class="text-base font-bold text-fg m-0">krewire/ts</h3>
-        <p class="text-sm text-muted leading-relaxed m-0">Zero-dependency TypeScript runtime and browser behaviors.</p>
-      </a>
-      <a href="https://github.com/krewire/krewire" target="_blank" rel="noopener" class="card p-6 flex flex-col gap-2 no-underline">
-        <span class="text-xs font-mono font-bold text-primary">LAYER 5 · DOCS</span>
-        <h3 class="text-base font-bold text-fg m-0">krewire/krewire</h3>
-        <p class="text-sm text-muted leading-relaxed m-0">Official bilingual documentation site deployed at docs.krewire.com.</p>
-      </a>
-      <a href="https://github.com/krewire/krew" target="_blank" rel="noopener" class="card p-6 flex flex-col gap-2 no-underline">
-        <span class="text-xs font-mono font-bold text-primary">LAYER 3 · CLI</span>
-        <h3 class="text-base font-bold text-fg m-0">krewire/krew</h3>
-        <p class="text-sm text-muted leading-relaxed m-0">Single developer CLI for build, bundle, test, and MCP.</p>
-      </a>
+      <Card Href="https://github.com/krewire/go" Target="_blank" Class="p-6 no-underline">
+        <div class="flex flex-col gap-2">
+          <span class="text-xs font-mono font-bold text-primary">LAYER 2 · GO</span>
+          <h3 class="text-base font-bold text-fg m-0">krewire/go</h3>
+          <p class="text-sm text-muted leading-relaxed m-0">Core libraries, ORM, web router, UI/TUI, and security.</p>
+        </div>
+      </Card>
+      <Card Href="https://github.com/krewire/ts" Target="_blank" Class="p-6 no-underline">
+        <div class="flex flex-col gap-2">
+          <span class="text-xs font-mono font-bold text-primary">LAYER 2 · TS</span>
+          <h3 class="text-base font-bold text-fg m-0">krewire/ts</h3>
+          <p class="text-sm text-muted leading-relaxed m-0">Zero-dependency TypeScript runtime and browser behaviors.</p>
+        </div>
+      </Card>
+      <Card Href="https://github.com/krewire/krewire" Target="_blank" Class="p-6 no-underline">
+        <div class="flex flex-col gap-2">
+          <span class="text-xs font-mono font-bold text-primary">LAYER 5 · DOCS</span>
+          <h3 class="text-base font-bold text-fg m-0">krewire/krewire</h3>
+          <p class="text-sm text-muted leading-relaxed m-0">Official bilingual documentation site deployed at docs.krewire.com.</p>
+        </div>
+      </Card>
+      <Card Href="https://github.com/krewire/krew" Target="_blank" Class="p-6 no-underline">
+        <div class="flex flex-col gap-2">
+          <span class="text-xs font-mono font-bold text-primary">LAYER 3 · CLI</span>
+          <h3 class="text-base font-bold text-fg m-0">krewire/krew</h3>
+          <p class="text-sm text-muted leading-relaxed m-0">Single developer CLI for build, bundle, test, and MCP.</p>
+        </div>
+      </Card>
     </div>
   </div>
 </section>

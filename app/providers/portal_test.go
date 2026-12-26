@@ -57,6 +57,9 @@ func TestKrewireGitHubIoApp(t *testing.T) {
 			home := client.Get("/")
 			client.AssertStatus(home, http.StatusOK)
 			client.AssertContains(home, "Krewire")
+			client.AssertContains(home, `data-component="Card"`)
+			client.AssertContains(home, `data-component="Button"`)
+			client.AssertContains(home, `data-component="Badge"`)
 		})
 	})
 }
