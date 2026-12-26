@@ -13,7 +13,7 @@ func RegisterAPI(r *router.Router) {
 		web.Respond().JSON(map[string]any{
 			"site":      "krewire.github.io",
 			"runtime":   "pkg.krewire.com/go/app",
-			"pillars":   []string{"Libraries", "TUI", "UI", "Test"},
+			"target":    "service",
 			"languages": []string{"go", "ts", "rs", "php", "py"},
 			"lockIn":    false,
 		}).Write(w)

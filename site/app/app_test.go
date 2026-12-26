@@ -1,22 +1,42 @@
 package app_test
 
 import (
+	"context"
 	"net/http"
 	"path/filepath"
 	"testing"
 
 	"github.com/krewire/krewire.github.io/site/app"
+	kapp "pkg.krewire.com/go/app"
 	"pkg.krewire.com/go/app/testkit"
 	test "pkg.krewire.com/go/testing"
 )
 
 func TestKrewireGitHubIoApp(t *testing.T) {
+	t.Setenv("APP_KEY", "")
+
 	testkit.Describe(t, "krewire.github.io on pkg.krewire.com/go/app", func(s *test.Suite) {
 		s.It("serves the open-source portal, healthz, and framework metadata", func(t *testing.T) {
 			siteRoot := filepath.Clean(filepath.Join("..", ".."))
 			application, err := app.New(siteRoot)
 			if err != nil {
 				t.Fatalf("app.New(%q): %v", siteRoot, err)
+			}
+			if application.Target() != kapp.TargetService {
+				t.Fatalf("Target() = %q, want service", application.Target())
+			}
+			if err := application.Boot(context.Background()); err != nil {
+				t.Fatalf("Boot: %v", err)
+			}
+			t.Cleanup(func() {
+				_ = application.Shutdown(context.Background())
+			})
+
+			if name, ok := application.Resolve("portal_name"); !ok || name != "krewire.github.io" {
+				t.Fatalf("portal_name = (%v, %v), want (krewire.github.io, true)", name, ok)
+			}
+			if root, ok := application.Resolve("site_root"); !ok || root != siteRoot {
+				t.Fatalf("site_root = (%v, %v), want (%q, true)", root, ok, siteRoot)
 			}
 
 			client := testkit.New(t, application)
@@ -28,6 +48,7 @@ func TestKrewireGitHubIoApp(t *testing.T) {
 			meta := client.Get("/api/framework")
 			client.AssertStatus(meta, http.StatusOK)
 			client.AssertContains(meta, `"lockIn":false`)
+			client.AssertContains(meta, `"target":"service"`)
 
 			home := client.Get("/")
 			client.AssertStatus(home, http.StatusOK)
