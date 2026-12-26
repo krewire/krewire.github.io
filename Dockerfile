@@ -7,8 +7,7 @@ COPY krew/ ./krew/
 COPY krewire.github.io/ ./krewire.github.io/
 
 RUN cd /workspace/krew && GOWORK=off CGO_ENABLED=0 go build -trimpath -ldflags="-s -w -buildid=" -o /bin/krew ./cmd/krew
-ARG BUILD_ENV=production
-RUN cd /workspace/krewire.github.io && /bin/krew build --env ${BUILD_ENV}
+RUN cd /workspace/krewire.github.io && /bin/krew build --env production
 
 # ── Stage 2: Serve static site ───────────────────────────────────────────────
 FROM nginx:alpine@sha256:df221db836e1754089190208cee7eeda94f233197056426eda74a43ab1abeac2
@@ -22,8 +21,7 @@ LABEL org.opencontainers.image.title="krewire-open" \
 RUN rm /etc/nginx/conf.d/default.conf
 
 COPY krewire.github.io/docker/nginx.conf /etc/nginx/conf.d/krewire.conf
-ARG BUILD_ENV=production
-COPY --from=builder /workspace/krewire.github.io/.krewire/build/${BUILD_ENV} /usr/share/nginx/html
+COPY --from=builder /workspace/krewire.github.io/.krewire/build/prod /usr/share/nginx/html
 
 EXPOSE 80
 
