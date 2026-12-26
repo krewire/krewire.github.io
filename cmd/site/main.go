@@ -11,7 +11,7 @@ import (
 
 	portalcfg "github.com/krewire/krewire.github.io/app/config"
 	"github.com/krewire/krewire.github.io/app/providers"
-	kapp "pkg.krewire.com/go/app"
+	"pkg.krewire.com/go/app"
 	"pkg.krewire.com/go/core/service"
 )
 
@@ -30,15 +30,15 @@ func main() {
 
 	if *buildOnly {
 		outDir := filepath.Join(absRoot, ".krewire", "build")
-		cliApp := kapp.New(kapp.Config{
+		cliApp := app.New(app.Config{
 			Name:              "krewire.github.io-build",
-			Target:            string(kapp.TargetCLI),
+			Target:            string(app.TargetCLI),
 			DisableCSRF:       true,
 			DisableErrorFiles: true,
 			LogLevel:          "error",
 		})
-		cliApp.UseRunner(kapp.RunnerFor(kapp.TargetCLI, "build-site", func(_ context.Context, _ service.Registry) error {
-			written, err := kapp.BuildSite(absRoot, outDir)
+		cliApp.UseRunner(app.RunnerFor(app.TargetCLI, "build-site", func(_ context.Context, _ service.Registry) error {
+			written, err := app.BuildSite(absRoot, outDir)
 			if err != nil {
 				return err
 			}

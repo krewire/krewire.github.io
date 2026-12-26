@@ -8,7 +8,7 @@ import (
 
 	portalcfg "github.com/krewire/krewire.github.io/app/config"
 	"github.com/krewire/krewire.github.io/app/providers"
-	kapp "pkg.krewire.com/go/app"
+	"pkg.krewire.com/go/app"
 	"pkg.krewire.com/go/app/testkit"
 	test "pkg.krewire.com/go/testing"
 )
@@ -23,7 +23,7 @@ func TestKrewireGitHubIoApp(t *testing.T) {
 			if err != nil {
 				t.Fatalf("providers.NewApp(%q): %v", siteRoot, err)
 			}
-			if application.Target() != kapp.TargetService {
+			if application.Target() != app.TargetService {
 				t.Fatalf("Target() = %q, want service", application.Target())
 			}
 			if err := application.Boot(context.Background()); err != nil {
