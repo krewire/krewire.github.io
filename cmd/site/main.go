@@ -9,7 +9,8 @@ import (
 	"path/filepath"
 	"syscall"
 
-	"github.com/krewire/krewire.github.io/site/app"
+	portalcfg "github.com/krewire/krewire.github.io/app/config"
+	"github.com/krewire/krewire.github.io/app/providers"
 	kapp "pkg.krewire.com/go/app"
 	"pkg.krewire.com/go/core/service"
 )
@@ -51,7 +52,11 @@ func main() {
 		return
 	}
 
-	application, err := app.New(absRoot)
+	cfg, err := portalcfg.FromEnv()
+	if err != nil {
+		log.Fatalf("load krewire.github.io config: %v", err)
+	}
+	application, err := providers.NewApp(cfg, absRoot)
 	if err != nil {
 		log.Fatalf("init krewire.github.io: %v", err)
 	}

@@ -10,7 +10,7 @@ This guide explains how to develop, preview, and build the **`krewire.github.io`
    ```bash
    go install github.com/krewire/krew/cli/cmd/krew@latest
    ```
-2. **Git & Go**: Configured for interacting with the repository (`site/go.mod` and `site/go.work`).
+2. **Git & Go**: Configured for interacting with the repository root (`go.mod`, `cmd/site/`, `app/`).
 
 ---
 

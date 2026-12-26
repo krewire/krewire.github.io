@@ -14,6 +14,8 @@ Official open-source community launchpad and ecosystem registry for **Krewire** 
 ## Build & Verify (`pkg.krewire.com/go/app`)
 
 ```bash
-cd site && gofmt -l . && go vet ./... && CGO_ENABLED=0 go build ./... && go test -v ./... && go run ./cmd/site --root .. --build
-cd .. && bash scripts/sh/verify_portal.sh
+gofmt -l . && GOWORK=off go vet ./... && GOWORK=off CGO_ENABLED=0 go build ./... && GOWORK=off go test -v ./...
+bash scripts/sh/check-go-replaces.sh
+go run ./cmd/site --root . --build
+bash scripts/sh/verify_portal.sh
 ```

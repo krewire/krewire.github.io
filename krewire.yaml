@@ -1,0 +1,7 @@
+name: krewire-open
+title: Krewire Open Source Portal
+base: /
+app_url: https://open.krewire.com
+base_domain: open.krewire.com
+asset_url: /assets
+output: .krewire/build

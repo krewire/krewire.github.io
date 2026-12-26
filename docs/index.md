@@ -8,7 +8,7 @@ The portal is published at **https://open.krewire.com/** (GitHub Pages hosting v
 
 ## Repository Overview
 
-- **App Runtime**: `pkg.krewire.com/go/app` (`site/cmd/site`, `site/go.mod`, `site/go.work`).
+- **App Runtime**: `pkg.krewire.com/go/app` (`cmd/site/`, `app/config/`, `app/providers/`, `routes/`, root `go.mod`).
 - **Build Engine**: `krew build` (powered by `pkg.krewire.com/go/ui/kiw` and `krewire` Framework).
 - **Target Platform**: GitHub Pages (`gh-pages` branch) and containerized static serving.
 
@@ -16,17 +16,20 @@ The portal is published at **https://open.krewire.com/** (GitHub Pages hosting v
 
 ## Directory Layout
 
-```
+```text
 krewire.github.io/
-├── site/                  # Krewire App runtime & entrypoint (site/cmd/site, go.mod, go.work)
-├── pages/                 # File-based routes (index.kiw → /)
-├── layouts/               # Page layouts (Base.kiw shell, Landing.kiw, Redirect.kiw)
-├── lang/                  # Bilingual localization dictionaries
-│   ├── en/                # English translations
-│   └── id/                # Indonesian translations
+├── go.mod                 # Go module manifest (single-app layout)
+├── krewire.yaml           # Portal metadata & build configuration
+├── cmd/site/              # Thin portal entrypoint (serve & --build)
+├── app/
+│   ├── config/            # Typed configuration (pkg.krewire.com/go/config)
+│   └── providers/         # AppProvider, DI bindings, lifecycle hooks
+├── routes/                # JSON API routes
+├── views/                 # Layouts and pages (.kiw)
+├── lang/                  # Bilingual localization dictionaries (en/, id/)
 ├── public/                # Static assets (favicons, manifest, client assets)
-├── scripts/               # Parity, smoke, and build verification scripts
-├── docker/                # Container nginx config (with Dockerfile & docker-compose.yml)
+├── deploy/docker/         # Container nginx config (with root Dockerfile & docker-compose.yml)
+├── scripts/               # Parity, smoke, replace guard, and build scripts
 ├── docs/                  # Contributor and developer guides (this folder)
 └── AGENTS.md              # AI agent guidelines for this repository
 ```

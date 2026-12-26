@@ -20,7 +20,7 @@ LABEL org.opencontainers.image.title="krewire-open" \
 
 RUN rm /etc/nginx/conf.d/default.conf
 
-COPY krewire.github.io/docker/nginx.conf /etc/nginx/conf.d/krewire.conf
+COPY krewire.github.io/deploy/docker/nginx.conf /etc/nginx/conf.d/krewire.conf
 COPY --from=builder /workspace/krewire.github.io/.krewire/build/prod /usr/share/nginx/html
 
 EXPOSE 80
